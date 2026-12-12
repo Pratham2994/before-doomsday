@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before Doomsday: every Marvel story, most needed first</title>
+<meta name="description" content="The full story of every Marvel movie and series, sorted by how much you need it for Avengers: Doomsday.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="bar" aria-label="Pages">
+  <a href="index.html">Before Doomsday</a>
+  <a href="index.html" aria-current="page">Titles</a>
+  <a href="recaps.html">Video recaps</a>
+  <a href="people.html">Who's who</a>
+  <a href="guides.html">Guides</a>
+</nav>
+<main class="wrap">
+  <header class="intro">
+    <h1>Every Marvel story, most needed first</h1>
+    <p>Start at the top and stop when you want. The color tells you how much a title matters for Avengers: Doomsday. Open a title for its full story, its end credit scenes and its characters. Everything here spoils the older titles. Nothing here spoils Doomsday.</p>
+  </header>
+  <div class="home">
+    <form class="filters" role="search">
+      <label>Search
+        <input type="search" name="text" placeholder="Title, person or topic" autocomplete="off">
+      </label>
+      <div class="switch" role="group" aria-label="Order">
+        <button type="button" data-order="need" aria-pressed="true">Most needed</button>
+        <button type="button" data-order="story" aria-pressed="false">Story order</button>
+      </div>
+      <details class="more">
+        <summary>Filters</summary>
+        <label>How needed <select name="need"><option value="">All</option></select></label>
+        <label>Universe <select name="universe"><option value="">All</option></select></label>
+        <label>Kind
+          <select name="kind">
+            <option value="">All</option>
+            <option value="movie">Movies</option>
+            <option value="series">Series</option>
+            <option value="animated">Animated</option>
+            <option value="special">Specials and shorts</option>
+          </select>
+        </label>
+        <label>Topic <select name="topic"><option value="">All</option></select></label>
+        <label class="check"><input type="checkbox" name="doomsday"> Has someone from Doomsday</label>
+        <label class="check"><input type="checkbox" name="left"> Hide what I finished</label>
+      </details>
+    </form>
+    <div id="titles" aria-live="polite"></div>
+  </div>
+</main>
+<script src="titles.js"></script>
+<script src="common.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
