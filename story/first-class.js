@@ -14,7 +14,8 @@ Charles shows the CIA that mutants exist. One night they try to catch Shaw's boa
 
 ## The first team
 With a machine made by the shy scientist **Hank McCoy**, the first **Cerebro**, they look for others. In one bar they ask a man with a cigar, **Logan**, and he tells them to get lost. They find **Banshee**, who screams; **Havok**, who shoots rings of fire; **Darwin**, who adapts to everything; and **Angel**, with insect wings.
-Shaw comes to them while Charles and Erik are in Russia. He kills every guard and asks the young ones to join him. Angel goes. Darwin tries to stop him, and Shaw puts energy in his mouth. Not even he can adapt to that.
+Charles and Erik go to Russia to catch Shaw. He is not there, but they bring back Emma Frost, and Charles reads the whole plan in her mind.
+In the meantime Shaw comes to the young ones. He kills every guard and asks the young ones to join him. Angel goes. Darwin tries to stop him, and Shaw puts energy in his mouth. Not even he can adapt to that.
 Charles brings the rest to his family's house. He teaches each of them. Erik lifted a submarine from rage, but he could not turn a distant radio dish. Charles finds a beautiful memory in his mind, of his mother and candles. Erik did not know that he still had it. Both have tears in their eyes. True focus lies somewhere between rage and serenity. The dish turns.
 Hank makes a serum to look normal, for his big feet and for Raven's skin. She has to think about beauty all day, she says, and nobody looks at her as she is. Erik does. She does not take the serum. Hank does, and it makes him worse. He becomes big, blue and covered with fur: **Beast**.
 
@@ -51,7 +52,7 @@ powers: Takes in any energy and gives it back.
 ends: Dead.
 @ Emma Frost | played by January Jones
 powers: Reads minds, diamond skin.
-ends: With Magneto.
+ends: With Magneto. Trask's people kill her later, before [[days-of-future-past]].
 @ Moira MacTaggert | played by Rose Byrne
 ends: Remembers nothing.
 @ Banshee, Havok, Darwin, Angel | the first students

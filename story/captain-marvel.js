@@ -39,7 +39,7 @@ quirks: Stubborn, jokes under pressure, loves old rock songs.
 ties: Maria is her best friend, and Monica calls her aunt. She broke her promise to come back soon.
 ends: In space. See [[the-marvels]]. Later taken by Doom.
 @ Nick Fury | played by Samuel L. Jackson
-quirks: Cuts his toast in triangles and loves the cat.
+quirks: Cannot eat toast that is cut in triangles, as he tells Carol to prove he is no Skrull. Loves the cat.
 ends: One eye less.
 @ Talos | played by Ben Mendelsohn
 quirks: Dry, polite, loves his family.

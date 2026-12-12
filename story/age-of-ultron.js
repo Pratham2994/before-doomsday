@@ -14,13 +14,13 @@ In the laboratory the thing wakes up. **Ultron** looks through the internet for 
 
 ## The twins and the metal
 Ultron meets the twins in a ruined church and takes them on. He talks like Tony, and he hates it when people say so.
-He buys vibranium from **Klaue** in South Africa and cuts off his arm by mistake. Wanda walks through the Avengers one by one and gives each a vision. Steve sees Peggy at a dance that never happened. Natasha sees the Red Room, where they made her unable to have children. Thor sees a dying Asgard. Bruce loses himself, and **Hulk** destroys a part of Johannesburg. Tony has to stop him in a huge suit called the Hulkbuster.
+He kills Strucker in his cell and writes the word "peace" on the wall in blood. He buys vibranium from **Klaue** in South Africa and cuts off his arm by mistake. Wanda walks through the Avengers one by one and gives each a vision. Steve sees Peggy at a dance that never happened. Natasha sees the Red Room, where they made her unable to have children. Thor sees a dying Asgard. Bruce loses himself, and **Hulk** destroys a part of Johannesburg. Tony has to stop him in a huge suit called the Hulkbuster.
 
 ## The farm
 The world is afraid of them. Clint takes them to a place that nobody knows, a farm with his pregnant wife Laura and two children. They chop wood and argue. Bruce tells Natasha that he cannot give her a normal life. She tells him what was done to her. Thor leaves to look for answers. **Nick Fury** sits in the barn and tells Tony to stop believing that all of it depends on him.
 
 ## Vision
-In Korea Ultron forces **Dr. Helen Cho** to build him a perfect body from living tissue and vibranium. He puts the stone from the sceptre in its forehead. It is the **Mind Stone**. While he is moving into it, Wanda reads his mind. He does not want to save people. He wants to kill all of them. The twins run from him and help Steve stop a train full of people. But Natasha is caught.
+In Korea Ultron takes over the mind of **Dr. Helen Cho** with the sceptre, and she builds him a perfect body from living tissue and vibranium. He puts the stone from the sceptre in its forehead. It is the **Mind Stone**. While he is moving into it, Wanda reads his mind. He does not want to save people. He wants to kill all of them. The twins run from him and help Steve stop a train full of people. But Natasha is caught.
 Tony and Bruce now have the body. Tony wants to put J.A.R.V.I.S. into it, because he was not destroyed, he was hiding. Steve does not trust this, and they fight. Then Thor jumps on the box and hits it with all his lightning. A red man with a gentle voice flies out. He looks at the city through the window.
 They ask him if he is on their side. He says that it is not so simple. He is not Ultron and not J.A.R.V.I.S. He is. He is on the side of life. Then he hands Thor the hammer. **He has lifted it, and no one else can.** They go with him. His name is **Vision**.
 

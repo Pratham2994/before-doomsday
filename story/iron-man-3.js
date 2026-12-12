@@ -12,11 +12,11 @@ On every television a terrorist with a beard and rings, the **Mandarin**, kills 
 
 ## The house falls
 Maya comes to warn him. Three helicopters fire rockets. Tony puts his suit on Pepper first, and she saves him. The house slides down the cliff into the sea, and he is trapped under concrete. His suit flies him, half unconscious, to the place where he had last looked for clues: Rose Hill in Tennessee, in the snow. The suit is dead, and the world believes that Tony is too.
-In a garage he meets **Harley**, a boy of about ten with a potato gun and no father. They make fun of each other, and he helps him. Tony finds out that the bombs are people. Soldiers who had lost arms and legs got Extremis. Some of them cannot control it. Two glowing agents attack him. He wins with what he finds in a kitchen. Harley tells him during another attack: you're a mechanic, so build something.
+In a garage he meets **Harley**, a boy of about ten with a potato gun and no father. They make fun of each other, and he helps him. Tony finds out that the bombs are people. Soldiers who had lost arms and legs got Extremis. Some of them cannot control it. Two glowing agents attack him. He wins with what he finds in a kitchen. Later he panics again, alone on the road, with Harley on the phone. You're a mechanic, the boy says, so build something.
 
 ## The actor
 He has no suit. He buys things from a hardware store and breaks into the Mandarin's house in Miami with nail guns and Christmas balls. He finds two girls in a bed, a toilet that flushes, and the most dangerous man in the world, who talks like a drunk Englishman. His name is **Trevor Slattery**. **He is an actor.** They gave him drugs, a boat and a script. He did not know that the deaths were real.
-The man behind it is **Killian**. He stood on that roof all night and wanted to jump, and then he had an idea: be anonymous. He covers up his exploding soldiers with a false terrorist. He owns the war on both sides. He has taken Pepper and given her Extremis. Maya changes her mind, and he shoots her.
+The man behind it is **Killian**. He stood on that roof all night and wanted to jump, and then he had an idea: be anonymous. He covers up his exploding soldiers with a false terrorist. He owns the war on both sides. Even the vice president works for him, because Extremis could give his daughter her leg back. He has taken Pepper and given her Extremis. Maya changes her mind, and he shoots her.
 The new **Iron Patriot**, Rhodes's suit in red, white and blue, is in Killian's hands. With it he takes the president out of his plane. Tony saves 13 people who are falling without parachutes, by letting them hold hands in the air. The suit is then hit by a truck. He was steering it from far away.
 
 ## Forty suits

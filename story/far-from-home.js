@@ -15,11 +15,11 @@ Peter leaves. Beck laughs, and the whole bar disappears.
 
 ## The lie
 Nothing was real. The monsters are pictures from drones with projectors, and real bombs for the damage. Beck invented this technology for Tony, who gave it a silly name and fired him. His team are all people whom Tony had once treated badly. Nowadays, he says, people will believe anything.
-MJ tells Peter that she knows he is Spider-Man. He was only 67 percent sure that she would. She has found a piece of a projector. They understand at the same moment.
+MJ tells Peter that she knows he is Spider-Man. Then she admits that she was only 67 percent sure. She has found a piece of a projector. They understand at the same moment.
 Peter rushes to Berlin to warn Fury. Beck is waiting. He puts Peter in a nightmare of pictures: falling buildings, a dead Iron Man who climbs out of his grave, MJ who falls. If you were good enough, maybe Tony would still be alive. Fury shoots Beck, and this Fury is an illusion too. Peter tells him who else knows, and steps backwards in front of a train.
 
 ## Tulips
-He wakes up in a prison in the Netherlands and calls **Happy**, in a field of flowers. He cries. Everyone I see is another Iron Man. Happy tells him that not even Tony could be Iron Man. He was a mess. But the one thing he never doubted was choosing you. On the plane Peter builds himself a suit, and puts his hand in the light just like Tony. Happy plays rock music.
+He wakes up in a prison in the Netherlands and calls **Happy**, in a field of flowers. He cries. Everywhere I go, I see his face, he says. Happy tells him that nobody can live up to Tony, not even Tony. He was a mess, and he doubted everything he did. The one thing he never doubted was choosing you. On the plane Peter builds himself a suit, and puts his hand in the light just like Tony. Happy plays AC/DC, and Peter says that he loves Led Zeppelin.
 
 ## London
 Beck wants the biggest monster ever, all four in one, over the Tower Bridge. He wants to kill Peter's friends, because they know. Peter jumps into the middle of the picture and sees the drones. He breaks them one after another, until his webs are empty. In the last corridor Beck fills the air with pictures again. Peter closes his eyes and trusts the feeling on his skin, the **Peter Tingle**, as May calls it. He goes through a dozen drones blind. Beck's own drone shoots Beck. A picture of him asks for mercy, and Peter catches the hand of the real one with a gun. You can't trick me anymore.

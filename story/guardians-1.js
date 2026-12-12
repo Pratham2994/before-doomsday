@@ -10,7 +10,7 @@ Earth, 1988. A boy listens to old songs on his tape player in a hospital. His mo
 ## Five criminals
 The fanatic **Ronan** wants that ball. He is a Kree who hates the peaceful planet **Xandar**. He made a deal with **Thanos**: the Orb for the death of Xandar. Thanos sends his two daughters, **Gamora** and **Nebula**. He raised both after he had killed their families.
 Gamora wants to steal it and get away from Thanos. On Xandar she fights Quill for it. The raccoon **Rocket** and the walking tree **Groot**, who are after the money on Quill's head, join in. All four are arrested and sent to the **Kyln**, a prison in space. There they meet **Drax**, a huge man with red marks. Ronan killed his wife and daughter. Drax takes every word literally. Nothing goes over my head, he says. My reflexes are too fast.
-They do not like each other. But Gamora knows a buyer who would pay four billion. Rocket makes a plan for the escape with a battery, a leg and a guard's tape. (The leg was a joke.) Quill goes back for his tape player.
+They do not like each other. But Gamora knows a buyer who would pay four billion. Rocket makes a plan for the escape with a battery, a leg and a guard's armband. (The leg was a joke.) Quill goes back for his tape player.
 
 ## Knowhere
 The buyer is the **Collector**. He lives in **Knowhere**, the cut-off head of a dead giant being, a Celestial. He opens the ball, and a purple stone lies in it. He tells them about the six **Infinity Stones**. They were made before the universe, and whoever holds them can destroy worlds. His servant girl takes it in her hand to get free of him, and it blows up her and half of his collection.
@@ -24,7 +24,8 @@ The black ship falls. Groot grows branches around them all, until they sit in a 
 
 ## The dance
 Ronan is still alive. He lifts the hammer over the city. Quill begins to sing and dance in front of him. What are you doing? Dance-off, bro. Rocket and Drax shoot the hammer, and Quill catches the stone. It is tearing him apart. He sees his mother, and this time he takes the hand that reaches for him. It is Gamora's. Drax and Rocket hold on too. Together they can bear it, and they turn Ronan to dust.
-Quill should have died from the stone. The doctors say that he is only half human. His father was something very old. Quill opens his mother's present, a second tape with songs. They fly away with clean records. Something good, something bad? Bit of both.
+Quill should have died from the stone. The doctors say that he is only half human. His father was something very old. He gives the Orb to Yondu, as he promised. Yondu flies off and opens it, and there is a toy troll in it. The real stone stays with the police of Xandar.
+Quill opens his mother's present, a second tape with songs. They fly away with clean records. Something good, something bad? Bit of both.
 
 # End credits
 ## First scene

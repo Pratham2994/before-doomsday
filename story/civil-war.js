@@ -21,6 +21,7 @@ A quiet doctor comes to ask Bucky questions. It is **Helmut Zemo**. He turns the
 When Bucky is himself again, he tells them what Zemo wanted to know. In Siberia there are **five more Winter Soldiers**, all worse than him. Steve thinks that Zemo will wake them. He cannot tell Ross, because no one would let him go. So he breaks the law.
 
 ## Two teams
+Wanda is not allowed to leave the Avengers' base, and Vision guards her. **Clint** breaks in to get her. Vision stops him, so she pushes Vision down through the floors with her power and walks out.
 - **With Steve:** Bucky, **Sam**, **Wanda**, **Clint (Hawkeye)** and **Scott Lang (Ant-Man)**, who is so happy to meet Captain America that he shakes his hand for too long.
 - **With Tony:** **Rhodes**, **Natasha**, **Vision**, **T'Challa** and a 15-year-old from New York. Tony finds **Peter Parker** in his bedroom. The boy climbs walls and wears a home-made suit. He says that if you can do what he can do, and you do not, and then bad things happen, they happen because of you.
 

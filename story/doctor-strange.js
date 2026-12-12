@@ -4,7 +4,7 @@ It explains how magic works in the MCU and tells you about the multiverse for th
 
 # The full story
 ## The stolen pages
-Men in robes cut off a librarian's head and tear pages out of an old book. Their leader is **Kaecilius**, with black, cracked eyes. A bald woman in yellow, **the Ancient One**, stops them in London. She folds the houses like paper. He gets away with the pages.
+Men in robes cut off a librarian's head and tear pages out of an old book. Their leader is **Kaecilius**. The dark magic will soon turn the skin around his eyes black and cracked. A bald woman in yellow, **the Ancient One**, stops them in London. She folds the houses like paper. He gets away with the pages.
 
 ## The hands
 **Stephen Strange** is the best brain surgeon in New York, and he knows it. He takes only cases that make him look good. He answers questions about songs during an operation. He was once together with **Christine Palmer**, a doctor, and she is still patient with him. One evening he drives too fast and looks at medical pictures on his phone. The car falls down a hill.
@@ -14,7 +14,7 @@ He hears of a man with a broken back who walks again. He learned it in Nepal, at
 ## Kamar-Taj
 Strange arrives with his last money. **Mordo**, a strict man who believes in rules, brings him in. Strange laughs at the talk about energy. The Ancient One pushes his **astral form**, his spirit, out of his body. Then she sends him through universes: hands that grow hands, colors, his own eye. She tells him that this world is only one of an infinite number. He lands on the floor and says: teach me. She throws him out on the street. He sits at the door for hours until Mordo asks her to change her mind.
 He learns slowly. His hands are not the problem, his pride is. She leaves him on Mount Everest so he has to open a door home by himself, and he does it just before he freezes. Then nothing can stop him. He reads all night and steals books from **Wong**, the serious librarian, with portals.
-In a forbidden book he finds the **Eye of Agamotto**, a necklace that can control time. He makes an apple whole again. Wong and Mordo shout at him. Breaking the laws of nature can make holes in reality or trap you in a moment forever. They tell him that the Avengers protect the world from physical dangers, and sorcerers protect it from mystical ones. Three houses, the **Sanctums** in New York, London and Hong Kong, make a shield around Earth.
+In the library lies the **Eye of Agamotto**, a necklace that can control time. A forbidden book tells him how to use it. He makes an eaten apple whole again. Wong and Mordo shout at him. Breaking the laws of nature can make holes in reality or trap you in a moment forever. They tell him that the Avengers protect the world from physical dangers, and sorcerers protect it from mystical ones. Three houses, the **Sanctums** in New York, London and Hong Kong, make a shield around Earth.
 
 ## The dark
 The stolen pages are a ritual to call **Dormammu**, the ruler of the **Dark Dimension**. It is a place beyond time. He eats worlds. Kaecilius lost his family and believes that he will give everyone eternal life. London falls. He attacks New York.

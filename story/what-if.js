@@ -13,9 +13,9 @@ The space pirates take the wrong boy from Earth in 1988: T'Challa. He is so good
 ## The murdered Avengers
 One after another, the future Avengers die before they meet. The killer is **Hank Pym**, whose daughter Hope died as an agent. Loki takes over the Earth. Fury finds Captain America and calls Captain Marvel.
 ## Doctor Strange loses his heart
-**The most important episode.** Christine dies in the car crash. Strange uses the Time Stone to save her, again and again, and she always dies. It is an **absolute point**: without her death he would never have become a sorcerer. He does not accept it. He swallows hundreds of magic beings for their power and brings her back. Reality cannot bear it. His whole universe melts. He begs the Watcher for help, and the Watcher says no. In the end **Strange Supreme** sits alone in a tiny glass bubble, the last thing left of his world.
+**The most important episode.** Christine dies in the car crash. Strange uses the Time Stone to save her, again and again, and she always dies. It is an **absolute point**: without her death he would never have become a sorcerer. He does not accept it. He swallows one magic being after another for their power and brings her back. Reality cannot bear it. His whole universe melts. He begs the Watcher for help, and the Watcher says no. In the end **Strange Supreme** sits alone in a tiny glass bubble, the last thing left of his world.
 ## Zombies
-Hank brings a virus back from the Quantum Realm. The Avengers become zombies. Peter, Bruce, T'Challa and the head of Scott Lang escape. This goes on in [[marvel-zombies]].
+Hank brings a virus back from the Quantum Realm. The Avengers become zombies. Vision can heal people with the Mind Stone, but he has been feeding them to a zombie Wanda. He tears the stone out of his own head. Hulk stays behind to hold Wanda back. Peter, T'Challa and the living head of Scott Lang fly to Wakanda with the stone, and a zombie Thanos is waiting there. This goes on in [[marvel-zombies]].
 ## Killmonger saves Tony
 He becomes Tony's friend, kills him, Rhodes and T'Challa, and is made the new Black Panther. Shuri and Pepper find out.
 ## Thor, the only child
@@ -23,7 +23,7 @@ Without Loki, Thor is a party prince. His party nearly destroys the Earth, until
 ## Ultron wins
 This Ultron got Vision's body and killed everything on Earth, then in the universe. He hears the Watcher talk. He breaks through into the space between the worlds and fights him through universe after universe. Only Natasha and Clint are left in his world. The Watcher breaks his oath and asks the lonely Strange Supreme for help.
 ## The Guardians of the Multiverse
-The Watcher picks Captain Carter, Star-Lord T'Challa, Thor, Killmonger, a Gamora who killed Thanos, and Natasha. With Strange they beat Ultron. Strange and the Watcher then keep him and Killmonger frozen in the glass bubble.
+The Watcher picks Captain Carter, Star-Lord T'Challa, Thor, Killmonger, a Gamora who killed Thanos, and Natasha. Natasha shoots an arrow with the mind of the Hydra scientist **Zola** into Ultron, and it destroys him from inside. Then Killmonger and Zola fight over the stones. Strange and the Watcher lock both of them up, frozen, and Strange guards them. Natasha gets a new home in the world where all the other Avengers were murdered.
 
 # Season 2
 ## Nebula in the Nova Corps
@@ -57,7 +57,7 @@ He and Darcy have an egg, and everybody in the galaxy wants it. Their daughter i
 ## The Emergence
 A giant is born from the Earth and breaks it in pieces (see [[eternals]]). Mysterio rules with illusions. **Riri Williams** beats him. The Watcher whispers to her.
 ## 1872
-Shang-Chi and Kate Bishop as cowboys. The Watcher saves a boy and is arrested by his own people.
+Shang-Chi and Kate Bishop as cowboys. They hunt a gangster called the Hood, and under the hood is Shang-Chi's own sister Xialing. The Watcher saves a boy and is arrested by his own people.
 ## The last two episodes
 Three other Watchers put him on trial because he helped. Captain Carter, Kahhori, Byrdie and a **Storm** who carries Thor's hammer break into their world to save him. They even ask the old Ultron with the stones. He has learned that a world without life is not peace, and he dies for them. Captain Carter gives her life to bring everyone to the universe of Strange Supreme, where he is now the universe itself. He takes the judges' power. The Watcher and his new friends watch over the multiverse together.
 

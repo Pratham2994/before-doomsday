@@ -18,7 +18,7 @@ Scott learns to fight from Hope, who hits hard, and to talk with ants. He names 
 For a last tool he has to break into an old Stark building. It is now the new Avengers base, and **Sam Wilson, the Falcon**, is on guard. Scott introduces himself politely. They fight, and Scott gets inside his wings and wins. He is a big fan.
 
 ## The heist
-Luis, **Kurt** and **Dave** help them. Luis goes in as a guard and whistles the whole time. Scott comes through the water pipes on a raft of ants, destroys the data and reaches the suit. It is a trap. Cross has known for a while. He sells to Hydra in front of them. Then everything blows up. Hank is shot. The building shrinks into nothing.
+Luis, **Kurt** and **Dave** help them. Luis goes in as a guard and whistles the whole time. Scott comes through the water pipes on a raft of ants, destroys the data and reaches the suit. It is a trap. Cross has known for a while. He sells to Hydra in front of them. There is a fight, and Hank is shot. Hope and Hank have seconds to get out before the bombs go off. The little tank on Hank's key ring is a real one. He makes it big, and they drive it through the wall. Then the building shrinks into nothing.
 Cross puts on the Yellowjacket. They fight inside a falling suitcase, on a phone that starts playing music, and in a garden. Scott hits him with a table tennis bat into an electric insect trap. Paxton arrests Scott.
 
 ## In Cassie's room

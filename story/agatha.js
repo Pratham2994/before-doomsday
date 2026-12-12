@@ -35,7 +35,8 @@ Lilia lays the cards and sends the others out. When the Seven come in, she turns
 
 ## Episode 8: Follow Me My Friend
 Rio makes a deal: she will leave Agatha alone in exchange for Billy. He has stolen a second life, and that is against the order.
-The last trial has only a room with plant lights. It turns out that it was Agatha who took Jen's magic long ago, by accident, for money. Jen breaks the bond and flies off. Agatha helps Billy to find Tommy. He feels around for a body that is about to be empty, a boy whom others are holding under water in a swimming pool, and pushes his brother's soul into it. He asks if he has killed the boy. Agatha says that sometimes boys die.
+They trip over their own shoes. The Road is a circle, and they are back at the start. Billy puts his shoes on, and they stand in the last trial, a room with plant lights and no soil. It turns out that it was Agatha who took Jen's magic long ago, by accident, for money. Jen breaks the bond and flies off. Agatha helps Billy to find Tommy. He feels around for a body that is about to be empty, a boy whom others are holding under water in a swimming pool, and pushes his brother's soul into it. He asks if he has killed the boy. Agatha says that sometimes boys die.
+Agatha is alone. In her locket, next to Nicholas's hair, she finds one dandelion seed. She plants it in a crack in the floor and waters it with her tears. It blooms, and she gets out.
 In her garden Agatha and Rio fight. Billy comes back and gives Agatha some of his power. Rio will take one of them. Agatha leaves the boy to her. He asks her in his head if that is how Nicholas died. She stops, walks to Rio and kisses her. The kiss of Death kills her, and flowers grow from her body.
 Billy goes home. In his room he looks at his posters: the sea, a wizard, a music studio, cards. **Every place on the Road looks like something in his room.**
 
