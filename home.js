@@ -8,12 +8,10 @@ fill("need", NEEDS.slice(1).map((n, i) => [i + 1, n.label]));
 fill("universe", UNIVERSES.map(u => [u.name, u.name]));
 fill("topic", [...new Set(TITLES.flatMap(t => t.topics))].sort((a, b) => a.localeCompare(b)).map(t => [t, t]));
 
-if (matchMedia("(min-width: 62rem)").matches) form.querySelector("details").open = true;
-
-const haystack = new Map(TITLES.map(t => [t.id, [t.name, t.year, t.why, t.universe, ...t.topics, ...t.inDoomsday, NAMES[t.id]].join(" ").toLowerCase()]));
+const haystack = new Map(TITLES.map(t => [t.id, plain([t.name, t.year, t.why, t.universe, ...t.topics, ...t.inDoomsday, NAMES[t.id]].join(" "))]));
 
 function matches(t) {
-  const words = form.text.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const words = plain(form.text.value).split(" ").filter(Boolean);
   return words.every(w => haystack.get(t.id).includes(w))
     && (!form.need.value || t.need === +form.need.value)
     && (!form.universe.value || t.universe === form.universe.value)
@@ -36,7 +34,7 @@ const row = t => `
     </div>
     <div class="side">
       <span class="tag">${NEEDS[t.need].label}</span>
-      <label class="done"><input type="checkbox" data-id="${t.id}"${done.has(t.id) ? " checked" : ""}> Done</label>
+      <label class="done"><input type="checkbox" aria-label="Done: ${escapeHtml(t.name)}" data-id="${t.id}"${done.has(t.id) ? " checked" : ""}> Done</label>
     </div>
   </li>`;
 
@@ -59,6 +57,7 @@ function render() {
     ? NEEDS.slice(1).map((n, i) => group(n.label, n.note, TITLES.filter(t => t.need === i + 1), i + 1))
     : UNIVERSES.map(u => group(u.name, u.about, u.ids.map(id => TITLES.find(t => t.id === id))));
   box.innerHTML = html.join("") || `<p class="empty">No title matches. Clear the search or change a filter.</p>`;
+  document.getElementById("count").textContent = `${TITLES.filter(matches).length} of ${TITLES.length} titles`;
 }
 
 form.addEventListener("input", render);
@@ -71,9 +70,11 @@ for (const b of buttons) b.addEventListener("click", () => {
 });
 
 box.addEventListener("change", e => {
+  const at = [...box.querySelectorAll("[data-id]")].indexOf(e.target);
   setDone(e.target.dataset.id, e.target.checked);
   render();
-  box.querySelector(`[data-id="${e.target.dataset.id}"]`)?.focus();
+  const ticks = box.querySelectorAll("[data-id]");
+  (ticks[at] || ticks[ticks.length - 1])?.focus();
 });
 
 box.addEventListener("click", e => {
@@ -82,7 +83,11 @@ box.addEventListener("click", e => {
   form.topic.value = topic;
   form.querySelector("details").open = true;
   render();
+  form.topic.focus({ preventScroll: true });
   box.scrollIntoView();
 });
 
 render();
+
+// After Back, the browser puts the old filters in place once the list is already drawn.
+addEventListener("pageshow", () => { loadDone(); render(); });

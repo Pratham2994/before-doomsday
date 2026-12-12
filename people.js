@@ -84,12 +84,10 @@ const people = document.getElementById("people");
 const names = document.getElementById("names");
 const find = document.getElementById("find");
 
-if (matchMedia("(min-width: 62rem)").matches) document.querySelector(".contents").open = true;
-
 function render() {
-  const words = find.value.toLowerCase();
+  const words = plain(find.value).trim();
   const shown = TEAMS
-    .map(([team, list]) => [team, list.filter(p => [team, ...p].join(" ").toLowerCase().includes(words))])
+    .map(([team, list]) => [team, list.filter(p => plain([team, ...p].join(" ")).includes(words))])
     .filter(([, list]) => list.length);
   const anchor = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
   names.innerHTML = shown.map(([team, list]) => `
@@ -103,7 +101,9 @@ function render() {
         <p class="role">${escapeHtml(who)}</p>
         <dl>${facts.map((f, i) => f && `<dt>${FIELDS[i]}</dt><dd>${inline(f)}</dd>`).join("")}</dl>
       </section>`).join("")}`).join("") || `<p>Nobody found. Try another name.</p>`;
+  markPlace();
 }
 
 find.addEventListener("input", render);
+for (const type of ["scroll", "hashchange"]) addEventListener(type, markPlace);
 render();

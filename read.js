@@ -11,10 +11,10 @@ function story(text) {
   const out = [];
   let list = false;
   let person = false;
-  const heading = (level, words, html = inline(words)) => {
+  const heading = (level, words) => {
     const anchor = words.toLowerCase().replace(/[^a-z0-9]+/g, "-") + "-" + contents.length;
     contents.push([level, words, anchor]);
-    return `<h${level} id="${anchor}">${html}</h${level}>`;
+    return `<h${level} id="${anchor}">${inline(words)}</h${level}>`;
   };
   for (const line of text.trim().split("\n").map(l => l.trim()).filter(Boolean)) {
     const isItem = line.startsWith("- ");
@@ -42,6 +42,8 @@ function story(text) {
     .map(([level, words, anchor]) => `<li${level === 3 ? ' class="sub"' : ""}><a href="#${anchor}">${escapeHtml(words)}</a></li>`).join("");
   if (title) main.querySelector("[data-done]").addEventListener("change", e => setDone(id, e.target.checked));
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  markPlace();
+  for (const type of ["scroll", "hashchange"]) addEventListener(type, markPlace);
 }
 
 function ending() {
@@ -61,9 +63,8 @@ if (!page) {
   head.firstElementChild.innerHTML = title
     ? `<h1>${escapeHtml(page.name)}</h1><p class="facts"><span class="tag">${NEEDS[title.need].label}</span> ${title.year}, ${title.kind}, ${title.universe}</p><p>${escapeHtml(page.why)}</p>${title.inDoomsday.length ? `<p><strong>In Doomsday:</strong> ${escapeHtml(title.inDoomsday.join(", "))}</p>` : ""}`
     : `<h1>${escapeHtml(page.name)}</h1><p>${escapeHtml(page.why)}</p>`;
-  if (matchMedia("(min-width: 62rem)").matches) document.querySelector(".contents").open = true;
   const script = document.createElement("script");
   script.src = `story/${id}.js`;
-  script.onerror = () => { main.innerHTML = `<p>This story is not written yet. Go back to <a href="index.html">all titles</a>.</p>`; };
+  script.onerror = () => { main.innerHTML = `<p>The story did not load. Check your connection, then reload the page.</p>`; };
   document.body.append(script);
 }
