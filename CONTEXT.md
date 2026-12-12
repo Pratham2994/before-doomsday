@@ -6,21 +6,22 @@ Last updated: 2026-12-13.
 
 ## Now
 
+- The site is online: https://pratham2994.github.io/before-doomsday/. A push to `main` publishes it.
 - All 128 titles and 6 guides have a full page. `node scripts/check.mjs` passes.
-- Home list, filters, search, story order, finished ticks, Who's who, Guides and Video recaps work at phone and laptop widths.
-- 28 YouTube recaps are listed. 27 were scanned through their transcript. Part 2 of the ComicVerse series was not, and its note says so.
-- Every red and orange title and the newest series were checked against the Marvel Cinematic Universe wiki or Wikipedia.
-- The owner wants every small detail right. All yellow stories are now checked line by line. In the blue group, homecoming to amazing-2 (in the order of `titles.js`) are checked.
+- Every title was compared with a source (the Marvel Cinematic Universe wiki or Wikipedia), except for the gaps listed below.
+- 87 official clips sit under the matching scene in 39 titles.
+- The topic `marvel's official list` marks the 17 titles that Marvel itself recommends before Doomsday.
+- 28 YouTube recaps are listed. 19 were read through their full transcript, and their notes were corrected. The others were only scanned: q71gLweEX1U, E1HY8Zq6Xuw, m_r5agbM_rY and CYsuZTElCTg (2 to 6 hours each), and the Hindi ones except ComicVerse Part 2.
 - The index on the left follows the scroll, and Back and Forward keep filters and place.
 
 ## Next
 
-1. Check the rest against a source: x-men-97, ironheart, she-hulk, secret-invasion, born-again-1, born-again-2, daredevil, blade, holiday-special, then all grey and black titles. Episode and movie plots come from the API of marvelcinematicuniverse.fandom.com and Wikipedia (10 titles in one request).
-2. Read all 28 recap transcripts in full. The owner asked for it.
-3. Build a sample on the Endgame page: official Marvel clips from YouTube at the matching scene. No copied movie stills. Show it to the owner before doing more pages.
-4. Then put the site online. The owner said yes to a public link. The plan is GitHub Pages.
-5. After December 18, 2026: the official cast list in `people.js` and `titles.js` can be compared with the movie.
+1. Read the other transcripts in full and correct their notes in `recaps.js`.
+2. After December 18, 2026: compare the official cast list in `people.js` and `titles.js` with the movie.
 
 ## Open questions
 
-- Known gaps, marked on their pages: end credit scenes of Daredevil: Born Again season 2, Wonder Man, Spider-Noir and the Punisher special; season 2 of Hit-Monkey; single episodes of Blade: The Series.
+- Checked only against a short summary or from memory, because no detailed source was found: season 2 of Hit-Monkey, single episodes of Blade: The Series, and some of the old cartoons, TV shows and animated movies.
+- Agents of S.H.I.E.L.D. is told in short. The start, middle and last episodes of each season were compared with Wikipedia, not all 136.
+- No official clip was found for: Deadpool & Wolverine, Brand New Day, Love and Thunder, the first three X-Men movies, First Class, Guardians of the Galaxy, The Dark World and Far From Home.
+- Not tested: a browser that blocks storage completely.

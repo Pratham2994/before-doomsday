@@ -6,11 +6,12 @@ A dark website that gets someone ready for Avengers: Doomsday (US release Decemb
 
 - **Titles:** every Marvel movie and series, most needed first. Each has the full story from the first scene to the last, its end credit scenes, and its characters with powers, limits, quirks and where they end up.
 - **Video recaps:** only YouTube recaps that were checked through their transcript.
+- **Clips:** official clips from the Marvel and studio YouTube channels, placed under the scene that they show.
 - **Who's who** and **Guides:** people, Doctor Doom, word list, X-Men timeline, objects, loose ends, whole story on one page.
 
 Done means: every id in `titles.js` has a story file that passes `node scripts/check.mjs`, the recaps page is enough on its own, and all pages work at phone and laptop widths.
 
-Not included: Doomsday leaks or plot spoilers, copied plot text, posters, accounts, a build step.
+Not included: Doomsday leaks or plot spoilers, copied plot text, posters or copied movie stills, accounts, a build step.
 
 ## Architecture
 
@@ -19,7 +20,8 @@ flowchart LR
   titles[titles.js: titles, tags, order] --> home[index.html + home.js]
   titles --> read[read.html + read.js]
   stories[story/id.js: one per title or guide] --> read
-  videos[recaps.html] --> yt([YouTube])
+  videos[recaps.html + recaps.js] --> yt([YouTube])
+  read -- picture first, player after a tap --> yt
   people[people.js] --> who[people.html]
   stories --> names[names.js: characters for search] --> home
   done[(localStorage: finished ids)] <--> home
@@ -36,7 +38,8 @@ There is no build and no server. `read.html?id=endgame` adds a script tag for `s
 | Stories | 128 titles in six need levels | done |
 | Recaps page | 28 checked videos, grouped, with two watch plans | done |
 | Who's who and guides | 59 people and 6 guides | done |
-| Online version | Opens on a phone through a link | todo |
+| Clips | 87 official clips in 39 titles | done |
+| Online version | GitHub Pages, https://pratham2994.github.io/before-doomsday/ | done |
 
 ## Decisions
 
@@ -49,3 +52,7 @@ There is no build and no server. `read.html?id=endgame` adds a script tag for `s
 | 2026-12-12 | Cartoons made before 2019 share a few pages | They have hundreds of episodes and no link to Doomsday. |
 | 2026-12-12 | Tag color is the only strong color, on a dark green-black page | The tag must be seen first. Green is Doom's color. |
 | 2026-12-12 | Atkinson Hyperlegible Next for text, Big Shoulders for headings | The pages are long reads, and Atkinson was made to be easy to read. |
+| 2026-12-13 | GitHub Pages from the `main` branch | It is free, and a push publishes the site. |
+| 2026-12-13 | Official YouTube clips instead of scene pictures | Movie stills are not ours to copy. A clip shows more, and the studios allow the embed. |
+| 2026-12-13 | A clip shows only its picture until a tap | The page stays fast, and YouTube's player loads only for readers who want it. |
+| 2026-12-13 | The topic "marvel's official list" marks 17 titles | Marvel published a list of its own. Yahoo and Deseret News agree on 15 of its entries (Loki is one of them, two seasons here), and Deseret also has VisionQuest. |

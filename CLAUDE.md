@@ -4,7 +4,8 @@ A plain HTML, CSS and JS site that tells every Marvel story in full, sorted by h
 
 ## Commands
 
-- Run: open `index.html` in a browser. There is nothing to install or build.
+- Run: open `index.html` in a browser. There is nothing to install or build. Clips play only on the live site, because YouTube refuses pages opened from a file.
+- Publish: `git push`. GitHub Pages serves the `main` branch at https://pratham2994.github.io/before-doomsday/.
 - Check stories: `node scripts/check.mjs` (missing files, missing sections, broken links between titles). It also rebuilds `names.js`, so run it after every story change.
 
 ## Where things live
@@ -20,6 +21,7 @@ A plain HTML, CSS and JS site that tells every Marvel story in full, sorted by h
 Each file is one call: ``story(`...`)``. No backticks or `${` inside the text.
 
 - `# Section`, `## Part`, `- list item`, `**bold**`, `[[title-id]]` or `[[title-id|shown words]]`.
+- A clip: `> youtube-id | what it shows`, on its own line under the matching paragraph. Only official channels (Marvel Entertainment, Sony Pictures, 20th Century Studios), and no Doomsday trailers.
 - A title needs these sections: `# Why it matters`, `# The full story`, `# End credits`, `# Characters`, `# Remember this`.
 - A character: `@ Name | role, actor`, then lines such as `powers:`, `limits:`, `quirks:`, `ties:`, `ends:`.
 
