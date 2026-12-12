@@ -1,6 +1,6 @@
 story(`
 # Why it matters
-It does not. A grown-up comedy with puppets about a villain with a huge head who loses his company and his wife. It has nothing to do with the M.O.D.O.K. in [[quantumania]].
+It does not. A grown-up comedy with animated puppets about a villain with a huge head who loses his company and his wife. It has nothing to do with the M.O.D.O.K. in [[quantumania]].
 
 # The full story
 ## The worst year
@@ -9,14 +9,14 @@ He steals a boot from Iron Man and is proud of it. But A.I.M. has no money, and 
 
 ## Back in time
 He wants to make it up to her with a time machine, and take her to the concert that they missed as students. It goes wrong, as he secretly wants to kill the young Austin there. They are stuck in the past and have to watch themselves grow up together, through all of their good years. They find each other again. Then they have to stop the trip to repair time, and **forget it all**. Only the viewer knows it. His younger self has followed them, with a splinter of the time crystal in his forehead. He is furious: **is this what I become?**
-With his daughter at a company party he learns to play with people's weaknesses. With the saddest villains of all, like **Melter** and **Tenpin**, he wants to steal Captain America's shield, and they only get as far as a restaurant. Melter dies of joy. At Lou's bar mitzvah party the boy falls into a rubbish portal to **Asgard** and becomes a famous magician there. MODOK starts a war between gods and goblins to get him back, and then claps for his tricks.
+With his daughter at a company party he learns to play with people's weaknesses. With the saddest villains of all, like **Melter** and **Tenpin**, he wants to steal Captain America's shield, and they only get as far as a restaurant. Melter dies of excitement. When Lou practices for his bar mitzvah, MODOK throws his magic things into a rubbish portal to **Asgard**. Lou goes in after them and becomes a famous magician there. MODOK starts a war between gods and goblins to get him back, and then claps for his tricks.
 
 ## Murderworld
-Jodie becomes famous and has a new boyfriend, **Wonder Man**, who is handsome and stupid. MODOK lets his daughter dress him for her party and is thrown out. One morning his family is suddenly nice to him and obeys him. They are robots. The young MODOK has locked up the real ones so that they can watch how happy he is without them. In **Arcade's** deadly amusement park everyone has to kill their copy. They manage it as a family, with two Lous at the end, because nobody knows which one is real.
-He wants to become better. He works quietly and makes coffee for others. But GRUMBL belongs to **Hexus**, an alien that eats planets through products. He and Monica stop it together. A.I.M. is his again.
+Jodie becomes famous and has a new boyfriend, **Wonder Man**, who is handsome and stupid. MODOK lets his daughter dress him for her party and is thrown out. Wonder Man leaves Jodie, and she takes MODOK back. One morning his family is suddenly nice to him and obeys him. They are robots. The young MODOK has locked up the real ones so that they can watch how happy he is without them. In **Arcade's** deadly amusement park everyone has to kill their copy. They manage it as a family, with two Lous at the end, because nobody knows which one is real.
+He wants to become better. He works quietly and makes coffee for others. But GRUMBL belongs to **Hexus**, a living company that robs whole planets with its products. MODOK finishes its new device, and then sells his and Monica's shares to **Iron Man**. With the money he starts his own company, A-I-M-2, and takes Monica and his helper **Gary** along. Gary kills Austin.
 
 ## The choice
-Lou's second party is just beautiful. Everyone dances. Jodie does not want him back, but she likes him again. Then the young MODOK comes as **the Anomaly**, stops time and kills his family in front of him. He offers him a deal. **You can have the greatest future of all, as ruler of the world. Or your family.** He shows it to him: a golden city where he is king. MODOK has 1,000 tries to save the four. He sees them die each time. In the end he takes the crown and kills the young one with it. He rules over everything. He sits on the throne and looks at a photo of them. And he tells his people what is next: **I will find a way to have it all.**
+The party for both Lous is just beautiful. MODOK dances with them. Jodie is not ready to be a couple again, but she wants him close. Then the young MODOK comes back as **the Anomaly**. He only pretended to be dead. Time freezes. He has seen many futures, and MODOK fails in all of them except one: **the one in which his family dies**. The loss makes him a better villain. MODOK loves them and cannot decide, and the Anomaly kills them. MODOK kills the Avengers and builds himself a perfect city. He tortures the Anomaly to death to get his family back, and it does not work. He has everything, and he is alone.
 
 # End credits
 There are none. It was cancelled after ten episodes.

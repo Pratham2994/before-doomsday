@@ -14,10 +14,10 @@ Roxxon dug for an energy that turns people into raging "terrors." The pipes unde
 
 # Season 2
 ## The missing girls
-Tandy dances ballet again and goes to a group for women who have been beaten. Tyrone steals from drug dealers. Young women disappear. O'Reilly has been split in two: the good one, and **Mayhem**, who kills gangsters with her claws. An ambulance service sells the girls into motels. **Lia**, the friendly leader of the group, is part of it, and Tandy is caught. They give her drugs and take away her hope.
-The man behind it is **Andre Deschaine**, a former jazz trumpet player. The same wave hit him. He has had terrible headaches since then, and only the **despair** of others stops them. He wants to play one perfect note and become a god, a **Loa**. He can trap people in a record shop in his world, with their saddest memory on each record.
-Tyrone gets Connors to confess in front of a camera, and Connors's uncle, a senator, kills him. His mother **Adina** shoots the senator. All the people in the city vanish into Andre's club, where they sit as if asleep. Tandy has to look at her father again in the other world. She thought that she would forgive him. She tells him that **she does not have to**. Tyrone fights a shadow of himself. Together they play Andre's note back at him.
-In the church they say goodbye to all. Tyrone's name is clean. They get on a bus to the next town that needs them. (They visit the [[runaways]] once.)
+Tandy dances ballet again and goes to a group for women who have been beaten. Tyrone steals from drug dealers. Young women disappear. O'Reilly has been split in two: the good one, and **Mayhem**, who kills gangsters with her claws. An ambulance service sells the girls into motels. **Lia**, a friendly nurse from the group, is part of it, and Tandy is caught. They give her drugs and take away her hope.
+The man behind it is **Andre Deschaine**, who leads the group for beaten women. He is a former jazz trumpet player. The same wave hit him. He has had terrible headaches since then, and only the **despair** of others stops them. He wants to play one perfect note and become a god, a **Loa**. He can trap people in a record shop in his world, with their saddest memory on each record. Evita's aunt **Chantelle** dies by his hand when he wants to know how to become a Loa. To help her friends, Evita gives herself in marriage to one of these spirits.
+**Connors** comes back out of Tyrone's darkness, and he is sorry. He wants to help to bring down his uncle, a senator who covered up Billy's death. Tyrone cannot kill him and takes him to his mother **Adina**. She waits until there is proof that her son is innocent. Then she shoots Connors. O'Reilly and Mayhem become one person again. All the people in the city vanish into Andre's club, where they sit as if asleep. Tandy has to look at her father again in the other world. She thought that she would forgive him. She tells him that **she does not have to**. Tyrone fights a shadow of himself. Together they play Andre's note back at him.
+In the church they say goodbye to all. The senator is arrested, and Tyrone's name is clean. They get on a bus to the next town that needs them. (They visit the [[runaways]] once.)
 
 # End credits
 There are none, except for O'Reilly's return at the end of season 1.
@@ -37,7 +37,7 @@ ends: Dead.
 @ Andre Deschaine | played by Brooklyn McLinn
 ends: Beaten.
 @ Adina Johnson | played by Gloria Reuben
-ends: Turns herself in.
+ends: Has told only the priest what she did.
 
 # Remember this
 - Roxxon is in many Marvel stories as the bad company.

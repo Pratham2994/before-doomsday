@@ -9,7 +9,7 @@ She brings him to **Phil Blumburtt**, who pretends to be a scientist and only cl
 
 ## The laser
 Phil has brought the real scientist, **Dr. Walter Jenning**. His laser telescope was pointed at a star and for no reason brought back something from there: **Howard**. They could send him home with it. When they get to the laboratory, it has just exploded. It has pulled something else down. Jenning sweats, and his voice becomes deeper. Something is growing inside of me. In a diner he shoots lightning from his eyes and cooks eggs on the table. He is now a **Dark Overlord of the Universe**, a demon that wants to fetch his friends. The guests there want to put Howard into the oven. The demon blows up the restaurant and takes Beverly along, because one of the Overlords needs her body.
-Howard and Phil take a small airplane without wings that can carry a lot, and fly it very badly, with the police behind them. At the laser the demon has tied Beverly to a bed. Howard shoots him with a disintegrator. The demon leaves Jenning and shows his true shape: a huge scorpion with many eyes. Howard hits it. It turns to dust.
+Howard and Phil find a tiny open airplane and fly it very badly, with the police behind them. At the laser the demon has tied Beverly to a bed. Howard shoots him with a disintegrator. The demon leaves Jenning and shows his true shape: a huge scorpion with many eyes. Howard hits it. It turns to dust.
 
 ## The choice
 But three more are already coming down through the beam. There is one way. Howard must **destroy the laser**, and he can never go home then. He looks at Beverly, shoots, and it explodes.
