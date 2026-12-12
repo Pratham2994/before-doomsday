@@ -234,6 +234,14 @@ section:not([data-need]) > .band { --need-ink: var(--text); }
 
 /* Recaps */
 
+.plans { display: grid; gap: 1.5rem; margin-bottom: 3.5rem; }
+.plans h2 { font-size: 1.75rem; font-weight: 900; }
+.plans ol { margin: 0.75rem 0 0; padding-left: 1.4rem; }
+.plans li { margin-bottom: 0.6rem; }
+.plans span { display: block; color: var(--soft); }
+#find { width: 100%; min-height: 2.75rem; padding: 0 0.75rem; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; }
+.wrap > .read { padding-top: 0; }
+
 .video { display: grid; gap: 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
 .video img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; background: var(--panel); display: block; }
 .video h3 { font-size: 1.6rem; font-weight: 800; }
@@ -241,6 +249,7 @@ section:not([data-need]) > .band { --need-ink: var(--text); }
 .video p { max-width: 62ch; }
 
 @media (min-width: 40rem) {
+  .plans { grid-template-columns: 1fr 1fr; gap: 3rem; }
   .video { grid-template-columns: 17rem 1fr; gap: 1.5rem; }
   .row .side { min-width: 11rem; }
 }

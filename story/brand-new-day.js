@@ -56,10 +56,11 @@ He meets Ned in the street and introduces himself only as Peter. He holds out hi
 Later, Ned's app finds Spider-Man again. The dot is **in outer space**.
 
 # End credits
-## Scene 1: the secret is out
+## Scene 1: the secret is out (summer version)
 Metzger is driven over a bridge at night. He holds Peter's old device in his arms. On the radio, the secret files of Damage Control are on the news. They speak of a hidden project about **mutants living among humans**.
 **What it means:** the main universe now knows that mutants exist, and Metzger has a machine that can switch them off.
-## Scene 2: Doctor Doom
+## Scene 2: Doctor Doom (December re-release)
+Many people have not seen this one. Sony put the movie back in cinemas in December 2026 with the title **(Brand New) Brand New Day** and added this scene.
 **Wong** walks through the magic house in New York and thinks somebody has broken in. It is **Doctor Strange**, back after a long time and in a panic. Wong asks what he has broken this time. Strange says that it was not him. Then he tells Wong what is going on:
 - The multiverse is falling apart. Somebody started the **incursions on purpose**.
 - The same person is **kidnapping everyone who might be able to stop it**. He already has **Bruce Banner** and **Captain Marvel**.

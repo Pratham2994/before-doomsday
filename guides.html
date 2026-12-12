@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guides: Doctor Doom, words, X-Men timeline and more</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="bar" aria-label="Pages">
+  <a href="index.html">Before Doomsday</a>
+  <a href="index.html">Titles</a>
+  <a href="recaps.html">Video recaps</a>
+  <a href="people.html">Who's who</a>
+  <a href="guides.html" aria-current="page">Guides</a>
+</nav>
+<main class="wrap">
+  <header class="intro">
+    <h1>Guides</h1>
+    <p>Short pages that tie all of the titles together. Read the first two right before the cinema.</p>
+  </header>
+  <ul class="list" id="guides"></ul>
+</main>
+<script src="titles.js"></script>
+<script src="common.js"></script>
+<script>
+  document.getElementById("guides").innerHTML = GUIDES.map(g => `
+    <li class="row"><div><h3><a href="read.html?id=${g.id}">${escapeHtml(g.name)}</a></h3><p>${escapeHtml(g.why)}</p></div></li>`).join("");
+</script>
+</body>
+</html>
