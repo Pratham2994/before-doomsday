@@ -3,7 +3,9 @@ story(`
 One of the best X-Men stories ever told, and the one with the most heart. It plays in its own animated universe and continues the cartoon from the 1990s ([[x-men-tas]]). The people have the same names as in Doomsday, but they are not the same people. It is very good for learning who **Gambit, Magneto, Cyclops, Beast and Nightcrawler** are inside.
 
 # The full story
-This page tells season 1. A second season follows it. My source here covers only the start of that one: the X-Men are lost in time and have to stop **Apocalypse**.
+This page tells both seasons.
+
+# Season 1
 
 ## Episode 1: To Me, My X-Men
 A year ago a man tried to kill **Charles Xavier**. Aliens took him away to heal him, and the world thinks that he is dead. **Cyclops** now leads the X-Men. They save a young mutant, **Roberto**, from people who hate them and use weapons from old Sentinel robots. They catch the inventor **Trask** in a desert and destroy the last robot factory, in a wonderful fight. Cyclops and **Jean**, who is pregnant, want to leave the team. Then **Magneto** comes through the door. He has Xavier's will. Everything that Charles built now belongs to him.
@@ -22,31 +24,51 @@ Bastion has secretly turned normal people into **Prime Sentinels**: neighbors, t
 Xavier comes home. Half of the team goes to Bastion, and half to Magneto. In the fight **Wolverine** stabs Magneto in the back. He answers by pulling **all of the metal out of Wolverine's body**. Xavier forces his way into Magneto's mind to save the Earth, and breaks it. He walks with him through the ruins of it as young friends. Jean becomes the **Phoenix** for a short time and saves her son. Cyclops says to a world that is afraid of them that they will go on protecting it.
 The humans fire all of their missiles at the asteroid. It falls. Magneto, who remembers his name again, stops it with everyone inside. There is a flash, and they are gone. **They are scattered through time:** Cyclops and Jean in the far future with a young Nathan, and Xavier, Magneto, Rogue, Beast and Nightcrawler in ancient Egypt, where they meet a boy who will be **Apocalypse**.
 
+# Season 2
+## The far future
+**Forge** finds Cyclops, Jean, Wolverine, Storm and Morph in the year 3960. Cyclops and Jean want to stay and raise their son **Nathan** there, after they had lost him once. **Apocalypse** rules this time and wants the boy as his next body. They free him. Nathan joins his mind with the living ship of Apocalypse. This is how he becomes **Cable**, and the others travel home.
+## A government team
+In the 1990s the X-Men are gone. The government sends its own mutant team, **X-Factor**, to catch runaway young mutants. Cable leads **X-Force**, who kill if they must. Jubilee stands between the two. Apocalypse has sent his Horsemen.
+## Ancient Egypt
+Xavier, Magneto, Rogue, Beast and Nightcrawler know who the young rebel **En Sabah Nur** will be. Magneto wants to teach him Charles's dream, so that he never becomes Apocalypse. Charles does not trust him. The pharaoh **Rama-Tut** turns out to be **Kang the Conqueror**. In a temple Nur finds the ship of the Celestials and sees his future. He takes the power. The others escape, and **Apocalypse kills Magneto** in front of Xavier, after Magneto has used himself up to save the city.
+## Claws
+Wolverine asks his old killers' team, with **Sabretooth**, to help him find the Weapon X laboratory. He says that it is for revenge. In truth he wants his metal back. The place is full of alien insects, the Brood. He gets his claws, and people die for it. Morph is sad that he thinks he is nothing without them.
+## A room that thinks
+Xavier relives Magneto's death again and again in the training room. The room becomes a living being, **Danger**, and attacks them. Magneto's daughter **Polaris** stops it. Storm now leads the school, and Xavier rebuilds Genosha.
+## Nightcrawler's brother
+An enemy of mutants, **Graydon Creed**, wants to be president. He is the human son of **Mystique** and Sabretooth, and so **Nightcrawler's** half-brother. Other mutants want to kill him. Nightcrawler fights a duel to save his life, then leaves him in the snow and will have nothing more to do with him.
+## Gambit comes back wrong
+Apocalypse has raised **Gambit** from the dead as his Horseman. Gambit takes over the minds of his old friends in New Orleans and wants to marry Rogue. Apocalypse himself sits in his head. Rogue goes in after him.
+## The price
+Cable shoots Gambit in the head to end Apocalypse, and sets him free instead. Rogue asks a Celestial for the power to stop him, and will pay with her life. She wins and locks Apocalypse into a crystal. She waits to die, and lives. **Nightcrawler gave his life in her place**, so that she and Gambit can be together.
+
 # End credits
-## Episode 10, mid-credits
+## Season 1, episode 10, mid-credits
 In the ruins of Genosha Apocalypse picks up one of Gambit's cards. So much pain, he says. So much death.
+## Season 2, mid-credits
+Mystique shoots the head of X-Factor and takes her place. Creed becomes president.
 
 # Characters
 @ Magneto | voice of Matthew Waterson
 quirks: Tries to be good for his dead friend, until people make it impossible.
-ends: Lost in the past.
+ends: Killed by Apocalypse in ancient Egypt.
 @ Gambit (Remy LeBeau) | voice of A.J. LoCascio
 powers: Charges things with energy.
 quirks: Cooks, flirts, hides his pain behind jokes.
-ends: Dead. Apocalypse seems to want to bring him back.
+ends: Dead in season 1, raised by Apocalypse, and free again.
 @ Rogue | voice of Lenore Zann
 powers: Takes powers through touch, flies, very strong.
-ends: Lost in the past.
+ends: With Gambit.
 @ Cyclops and Jean | voices of Ray Chase and Jennifer Hale
-ends: In the year 3960.
+ends: Home again, without their son.
 @ Storm | voice of Alison Sealy-Smith
-ends: Missing.
+ends: Head of the school.
 @ Wolverine | voice of Cal Dodd
-ends: Without metal and badly hurt.
+ends: Has his metal back.
 @ Charles Xavier | voice of Ross Marquand
-ends: Lost in the past.
+ends: Leads the mutants on Genosha.
 @ Nightcrawler | voice of Adrian Hough
-ends: Joined after Genosha.
+ends: Dead. He gave his life for Rogue.
 
 # Remember this
 - This is another universe.

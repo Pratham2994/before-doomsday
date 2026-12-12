@@ -65,7 +65,7 @@ const TITLES = [
   ["fantastic-four-2005", "Fantastic Four", "2005", "movie", 4, "doctor doom, fantastic four, origin", "", "An older team and an older Doom, from another universe. This Johnny Storm returns in Deadpool & Wolverine."],
   ["silver-surfer", "Fantastic Four: Rise of the Silver Surfer", "2007", "movie", 4, "doctor doom, fantastic four", "", "The older team against Galactus, with Doom stealing cosmic power."],
   ["agent-carter", "Agent Carter", "2015 to 2016", "series", 4, "spies, 1940s", "Peggy Carter", "Two seasons about Peggy after Steve was lost in the ice."],
-  ["x-men-97", "X-Men '97", "2024", "animated", 4, "x-men, mutants, time travel", "", "A great X-Men story in its own animated world. The same characters, but not the same people as in Doomsday."],
+  ["x-men-97", "X-Men '97, Seasons 1 and 2", "2024 to 2026", "animated", 4, "x-men, mutants, time travel", "", "A great X-Men story in its own animated world. The same characters, but not the same people as in Doomsday."],
   ["origins-wolverine", "X-Men Origins: Wolverine", "2009", "movie", 4, "x-men, origin", "Cyclops", "Wolverine's past, with an earlier Gambit and a bad version of Deadpool."],
   ["apocalypse", "X-Men: Apocalypse", "2016", "movie", 4, "x-men, mutants", "", "The young X-Men team in the 1980s, in the changed timeline."],
   ["the-wolverine", "The Wolverine", "2013", "movie", 4, "x-men", "Professor X, Magneto", "Logan in Japan. The end scene leads into Days of Future Past."],
