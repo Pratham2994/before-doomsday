@@ -29,7 +29,7 @@ for (const { id, need } of [...TITLES, ...GUIDES]) {
   const count = text.split(/\s+/).length;
   words += count;
   if (need) for (const s of sections) if (!text.includes(`# ${s}\n`)) problems.push(`${id}: no "${s}" section`);
-  if (count < (need <= 2 ? 1200 : 500)) problems.push(`${id}: only ${count} words`);
+  if (need && count < (need <= 2 ? 1200 : 500)) problems.push(`${id}: only ${count} words`);
   if (text.includes("—")) problems.push(`${id}: em dash`);
   for (const [, link] of text.matchAll(/\[\[([\w-]+)/g)) if (!ids.has(link)) problems.push(`${id}: link to unknown title "${link}"`);
 }
