@@ -56,7 +56,7 @@ Christine returns to Earth-838. Strange tells her that he loves her in every uni
 # End credits
 ## Mid-credits
 Strange walks down the street as if nothing has happened. A woman in purple cuts open the air with a knife. She says that he caused an incursion and they are going to fix it, unless he is afraid. His third eye opens, and he follows her into the **Dark Dimension**. Her name is **Clea**.
-**What it means:** Strange has been busy with a broken universe ever since. **Comics:** Clea is a powerful sorceress, and she and Strange marry.
+**What it means:** Strange is away for a long time after this. He comes back, in a panic, at the end of [[brand-new-day]]. **Comics:** Clea is a powerful sorceress, and she and Strange marry.
 ## Post-credits
 A pizza seller, whom Strange had made to hit himself, finally stops hitting himself. It is a joke.
 
@@ -72,7 +72,7 @@ powers: Chaos magic. She can change reality, enter minds, fly, throw energy, and
 limits: Grief. She needs time for big spells.
 quirks: Speaks softly while she does terrible things.
 ties: Vision, and her sons Billy and Tommy. See [[agatha]] and [[visionquest]] for the boys.
-ends: The mountain falls on her. She is thought to be dead. Nobody has shown a body.
+ends: The mountain falls on her, and everyone thinks that she is dead. **She is alive.** Doctor Doom finds her at the end of [[visionquest]].
 @ America Chavez | played by Xochitl Gomez
 powers: Opens star-shaped doors between universes. Strong hits. She is unique: there is no other version of her anywhere, so she does not dream.
 limits: At first it only works when she is afraid.
@@ -90,4 +90,5 @@ ends: All five are dead. These are **not** the Reed and Xavier of Doomsday.
 - The main Marvel universe is called **Earth-616** here for the first time in a movie.
 - There are many versions of Reed and Xavier.
 - Every Darkhold is gone. Strange has a third eye and left with Clea.
+- Wanda did not die here. Doom finds her later.
 `);
