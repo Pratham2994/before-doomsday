@@ -84,7 +84,10 @@ const people = document.getElementById("people");
 const names = document.getElementById("names");
 const find = document.getElementById("find");
 
+if (history.state) find.value = history.state.text;
+
 function render() {
+  history.replaceState({ text: find.value }, "");
   const words = plain(find.value).trim();
   const shown = TEAMS
     .map(([team, list]) => [team, list.filter(p => plain([team, ...p].join(" ")).includes(words))])

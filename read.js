@@ -41,7 +41,8 @@ function story(text) {
   document.querySelector(".contents ul").innerHTML = contents
     .map(([level, words, anchor]) => `<li${level === 3 ? ' class="sub"' : ""}><a href="#${anchor}">${escapeHtml(words)}</a></li>`).join("");
   if (title) main.querySelector("[data-done]").addEventListener("change", e => setDone(id, e.target.checked));
-  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  const isBack = performance.getEntriesByType("navigation")[0].type !== "navigate";
+  if (location.hash && !isBack) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   markPlace();
   for (const type of ["scroll", "hashchange"]) addEventListener(type, markPlace);
 }

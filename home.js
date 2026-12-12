@@ -10,6 +10,21 @@ fill("topic", [...new Set(TITLES.flatMap(t => t.topics))].sort((a, b) => a.local
 
 const haystack = new Map(TITLES.map(t => [t.id, plain([t.name, t.year, t.why, t.universe, ...t.topics, ...t.inDoomsday, NAMES[t.id]].join(" "))]));
 
+// The history entry keeps the filters, so Back and Forward bring them back with the scroll place.
+const more = form.querySelector("details");
+function save() {
+  history.replaceState({ order, open: more.open, fields: [...new FormData(form)] }, "");
+}
+if (history.state) {
+  order = history.state.order;
+  more.open = history.state.open;
+  for (const [name, value] of history.state.fields) {
+    if (form[name].type === "checkbox") form[name].checked = true;
+    else form[name].value = value;
+  }
+}
+more.addEventListener("toggle", save);
+
 function matches(t) {
   const words = plain(form.text.value).split(" ").filter(Boolean);
   return words.every(w => haystack.get(t.id).includes(w))
@@ -53,6 +68,8 @@ function group(name, note, titles, need) {
 }
 
 function render() {
+  save();
+  for (const b of buttons) b.setAttribute("aria-pressed", b.dataset.order === order);
   const html = order === "need"
     ? NEEDS.slice(1).map((n, i) => group(n.label, n.note, TITLES.filter(t => t.need === i + 1), i + 1))
     : UNIVERSES.map(u => group(u.name, u.about, u.ids.map(id => TITLES.find(t => t.id === id))));
@@ -65,7 +82,6 @@ form.addEventListener("submit", e => e.preventDefault());
 
 for (const b of buttons) b.addEventListener("click", () => {
   order = b.dataset.order;
-  for (const x of buttons) x.setAttribute("aria-pressed", x === b);
   render();
 });
 
@@ -81,7 +97,7 @@ box.addEventListener("click", e => {
   const topic = e.target.dataset.topic;
   if (!topic) return;
   form.topic.value = topic;
-  form.querySelector("details").open = true;
+  more.open = true;
   render();
   form.topic.focus({ preventScroll: true });
   box.scrollIntoView();
@@ -89,5 +105,5 @@ box.addEventListener("click", e => {
 
 render();
 
-// After Back, the browser puts the old filters in place once the list is already drawn.
+// Back can show this page as it was, with old ticks.
 addEventListener("pageshow", () => { loadDone(); render(); });
