@@ -10,7 +10,7 @@ fill("topic", [...new Set(TITLES.flatMap(t => t.topics))].sort((a, b) => a.local
 
 if (matchMedia("(min-width: 62rem)").matches) form.querySelector("details").open = true;
 
-const haystack = new Map(TITLES.map(t => [t.id, [t.name, t.year, t.why, t.universe, ...t.topics, ...t.inDoomsday].join(" ").toLowerCase()]));
+const haystack = new Map(TITLES.map(t => [t.id, [t.name, t.year, t.why, t.universe, ...t.topics, ...t.inDoomsday, NAMES[t.id]].join(" ").toLowerCase()]));
 
 function matches(t) {
   const words = form.text.value.toLowerCase().split(/\s+/).filter(Boolean);

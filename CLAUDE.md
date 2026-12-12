@@ -5,12 +5,13 @@ A plain HTML, CSS and JS site that tells every Marvel story in full, sorted by h
 ## Commands
 
 - Run: open `index.html` in a browser. There is nothing to install or build.
-- Check stories: `node scripts/check.mjs` (missing files, missing sections, broken links between titles).
+- Check stories: `node scripts/check.mjs` (missing files, missing sections, broken links between titles). It also rebuilds `names.js`, so run it after every story change.
 
 ## Where things live
 
 - `titles.js`: every title, its need level, tags, order, and the guide list. Array order is the need order.
 - `story/<id>.js`: the text of one title or guide.
+- `names.js`: the character names that the search on the home page uses. Generated.
 - `home.js`, `read.js`, `common.js`: the list, the reading page, shared helpers.
 - `people.js` and `people.html`: Who's who. `recaps.html`: the checked videos.
 
