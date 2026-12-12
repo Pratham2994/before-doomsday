@@ -9,7 +9,7 @@ They have bought **Knowhere**, the head of a dead giant, and are rebuilding it. 
 **Mantis** has a secret. Ego was also her father. She has never told Peter, because it would remind him of the worst man he knew. **Drax** knows. They want to give Peter the best present of all: something from his childhood. It should be his greatest hero, who once taught a whole town to dance. They will fly to Earth and get **Kevin Bacon**.
 
 ## Earth
-In Hollywood people think that they are in costume. They take photos with tourists and get a lot of money. They drink too much in a club and buy a map of the stars' houses. At Kevin Bacon's house stands a lot of plastic figures, and Drax fights them, because he thinks that they are alive. Mantis touches the actor and tells him to come along and be happy. He is delighted. He kindly takes off his clothes for the police.
+In Hollywood people think that they are in costume. They take photos with tourists and get a lot of money. They drink too much in a club, and a woman there gives them a map of the stars' houses. They ring at Kevin Bacon's door and ask him to come along as a present. He says no, so they break in, and he runs. The police come, and the two knock them out. Then Mantis touches the actor and tells him to come along and be happy. He is delighted.
 On the ship they learn that he is an actor. **He is not really a hero.** He has never saved a town. Drax and Mantis are horrified. Actors are the worst, the most disgusting thing. She orders him to act like a hero for Peter.
 
 ## The present
