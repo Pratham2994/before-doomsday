@@ -9,7 +9,7 @@ Last updated: 2026-12-12.
 - All 128 titles and 6 guides have a full page. `node scripts/check.mjs` passes.
 - Home list, filters, search, story order, finished ticks, Who's who, Guides and Video recaps work at phone and laptop widths.
 - 28 YouTube recaps are listed. 27 were scanned through their transcript. Part 2 of the ComicVerse series was not, and its note says so.
-- Plots of the newest titles (2026) were checked against the Marvel Cinematic Universe wiki and Wikipedia.
+- Every red and orange title and the newest series were checked against the Marvel Cinematic Universe wiki or Wikipedia. Most yellow, blue, grey and black titles before 2025 were written from memory and were not checked line by line.
 
 ## Next
 

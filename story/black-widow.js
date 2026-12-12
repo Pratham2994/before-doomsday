@@ -28,7 +28,7 @@ But Melina had already called the Red Room.
 It is not on the ground at all. It is **a fortress in the clouds**. That is why nobody found it.
 Natasha sits in front of Dreykov. She cannot hurt him. He put a lock in every Widow: they cannot attack him while they smell him. He tells her that he has Widows everywhere and with one word can start wars and stop the economy. Taskmaster takes off the mask. It is **Antonia**, his daughter. She lived, badly burned, with a machine in her neck. Natasha did that.
 Natasha makes him so angry that he hits her. Then she smashes her own nose against the table and cuts the nerve, so she cannot smell. **It was all her plan.** In the farmhouse the "parents" and she had switched places. Melina and Alexei are free inside the building.
-While the family fights, Yelena destroys the engines. Natasha copies all his data. She throws the red dust over a group of Widows just before they kill her, and they wake up. The fortress falls. Dreykov tries to fly away. Yelena jumps on the plane and blows it up with herself on the wing. Natasha dives after her through falling pieces of metal and gives her a parachute.
+Melina destroys an engine, Alexei fights Taskmaster, and Yelena looks for the other Widows. Natasha copies all his data. She throws the red dust over a group of Widows just before they kill her, and they wake up. The fortress falls. Dreykov tries to fly away. Yelena jumps on the plane and blows it up with herself on the wing. Natasha dives after her through falling pieces of metal and gives her a parachute.
 On the ground Natasha opens Taskmaster's mask and gives her the dust. Antonia asks if he is gone. Yes, he is.
 
 ## Goodbye
