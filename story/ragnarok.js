@@ -11,16 +11,19 @@ In Asgard something is wrong. His father **Odin** eats grapes and watches a play
 Loki left him in an old people's home in New York, and it has been torn down. A sorcerer calls them: **Doctor Strange**. He lets Loki fall through the air for 30 minutes and sends Thor to Norway with a full glass of beer that never gets empty.
 Odin sits by the sea. He is dying. He tells his sons that he loves them and that he had a first child, **Hela**. He locked her away. His life was the lock. He turns into golden light. Thor's hands begin to crackle.
 A black hole opens, and Hela walks out, the **goddess of death**. She tells them to kneel. Thor throws his hammer. **She catches it with one hand and breaks it into pieces.** Loki screams for the bridge to bring them home. Hela follows them into the light and throws both out. She lands in Asgard and kills two of Thor's old friends in seconds. The whole army stands against her, and she kills them all, along with **Hogun**.
+> 5bIBjrjVl8M | Hela walks out
 
 ## The planet of trash
 Thor falls on **Sakaar**, a planet where everything lost in the universe lands. A drunk woman catches him and sells him to its ruler, the **Grandmaster**, an old, cheerful and cruel man who melts people with a stick. Loki landed there weeks before and is already his friend.
 Thor must fight in the arena. His friend there is **Korg**, a soft-voiced man of stone who tried to start a revolution but did not print enough leaflets. An old man (Stan Lee) cuts Thor's hair with a horrible machine.
 The seller is a **Valkyrie**, one of Asgard's legendary female warriors. Long ago Odin sent them all against Hela, and only she survived. She drinks to forget.
 The doors of the arena open, and the champion comes out. Thor shouts with joy. It is **Hulk**, who has been missing for two years since [[age-of-ultron]]. He knows him from work! Hulk wants to smash. In the fight Thor's eyes become white, and lightning comes out of him without the hammer. He is winning, and the Grandmaster shocks him with a button. Loki jumps up when Hulk slams Thor into the floor, because now Thor knows how it feels.
+> GlKbCEJrJwY | Thor against Hulk in the arena
 
 ## Friends from work
 Hulk can speak now, like a small child. He loves it here because people cheer. On the old Avengers plane a recording of Natasha plays, and Hulk turns back into **Bruce Banner**. He has been Hulk for two years and knows nothing. If he changes again, he may never come back.
 Thor gathers his team: Valkyrie, who has decided to die fighting Hela; Bruce; and even Loki. The two brothers talk in a lift. Thor says that he once thought they would fight side by side forever. But maybe Loki belongs here. Loki betrays him for the reward, and Thor has already put the shock button on his back. He leaves him there on the floor and says that life is about growing, but Loki just stays the same.
+> kQfR4nPcQ-E | Thor tells the story of Loki and the snake
 They steal the Grandmaster's party ship and fly through a hole in space called the Devil's Anus. Korg starts his revolution and finds Loki, who needs a ride.
 
 ## Hela's home

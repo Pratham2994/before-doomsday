@@ -19,6 +19,7 @@ In Agatha's cellar they sing the **Ballad of the Witches' Road**, and a door ope
 ## Episodes 3 and 4: the first trials
 In a beautiful house by the sea they drink wine, and it is poison. They have 30 minutes to make a cure. Each sees her worst fear. Agatha sees a crib, and in it lies the Darkhold. People say that she gave up her child for that book. They escape through the oven as the sea breaks in. Sharon is dead. The others did not even know her name properly.
 They call for a new green witch, and out of the ground climbs Rio. In a music studio from the 1970s a demon burns Alice. It is the curse of her family. They sing her mother's version of the Ballad, which was a protection spell for her all along, and she kills the demon. Teen is badly wounded, and Jen heals him. That night Agatha wants to kiss Rio. Rio tells her that the boy is not hers.
+> 0n_YrsoL8ss | They call for a green witch
 
 ## Episode 5: Darkest Hour
 The Salem Seven hunt them, and they flee on brooms. The next trial is a party from the 1980s with a talking board. Agatha's mother speaks from beyond. She tells them to leave Agatha behind, and takes over her body. Alice saves her with her magic, and Agatha sucks it all up, and Alice dies. Agatha says that she could not stop. A child's voice calls for her to stop. It is her dead son **Nicholas**.
@@ -36,6 +37,7 @@ Lilia lays the cards and sends the others out. When the Seven come in, she turns
 ## Episode 8: Follow Me My Friend
 Rio makes a deal: she will leave Agatha alone in exchange for Billy. He has stolen a second life, and that is against the order.
 They trip over their own shoes. The Road is a circle, and they are back at the start. Billy puts his shoes on, and they stand in the last trial, a room with plant lights and no soil. It turns out that it was Agatha who took Jen's magic long ago, by accident, for money. Jen breaks the bond and flies off. Agatha helps Billy to find Tommy. He feels around for a body that is about to be empty, a boy whom others are holding under water in a swimming pool, and pushes his brother's soul into it. He asks if he has killed the boy. Agatha says that sometimes boys die.
+> k7cJYRabjMQ | Agatha helps Billy to find Tommy
 Agatha is alone. In her locket, next to Nicholas's hair, she finds one dandelion seed. She plants it in a crack in the floor and waters it with her tears. It blooms, and she gets out.
 In her garden Agatha and Rio fight. Billy comes back and gives Agatha some of his power. Rio will take one of them. Agatha leaves the boy to her. He asks her in his head if that is how Nicholas died. She stops, walks to Rio and kisses her. The kiss of Death kills her, and flowers grow from her body.
 Billy goes home. In his room he looks at his posters: the sea, a wizard, a music studio, cards. **Every place on the Road looks like something in his room.**

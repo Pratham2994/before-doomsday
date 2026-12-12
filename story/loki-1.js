@@ -14,6 +14,7 @@ A cartoon clock named **Miss Minutes** explains the rules in a short film:
 - If the branch grows too far, there will be another war. So the TVA takes the variant and **resets** the branch. Everything on it is wiped away.
 A judge named **Ravonna Renslayer** finds Loki guilty. Loki says the Avengers should be on trial, since they travelled in time. She answers that they were supposed to. He was not supposed to escape.
 **Mobius M. Mobius**, a calm agent with a grey mustache and a love of jet skis, saves Loki from being deleted. He puts him in a room with a projector and asks why he hurts people. Then he shows Loki the rest of his life. Loki sees that he will help cause the death of his own mother, Frigga. He sees his father die, sees himself make peace with Thor, and then sees **Thanos** break his neck.
+> t_hzOYHNOaU | Mobius introduces himself
 Loki gets away for a moment and finds a desk drawer full of Infinity Stones. The clerk, **Casey**, says some people use them to hold down paper. Loki understands that this place is stronger than anything he ever wanted. He goes back and tells the truth: he does not enjoy hurting people. He does it because he is afraid and wants to look strong.
 Mobius offers him a job. A dangerous variant is killing TVA soldiers and stealing the bombs that erase timelines. That variant is also Loki.
 

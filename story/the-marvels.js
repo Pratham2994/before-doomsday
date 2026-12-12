@@ -14,6 +14,7 @@ Monica floats outside the space station of **Nick Fury** to look at one of these
 
 ## The switch
 Every time two of them use their powers at the same moment, they swap. It is a mess. In one fight they jump between a space station, an alien ship and the living room of the Khan family. Kamala's parents and brother fight soldiers with a bowl and a hammer. The house is badly damaged.
+> HcfuSL2AOSg | The three change places
 Monica understands that all three powers use light, and that the bands have tangled them together. She is cold to Carol, who has hurt her. Kamala is so happy that she can hardly speak.
 
 ## The peace talks
@@ -23,6 +24,7 @@ On Carol's ship the three learn to swap on purpose, with jump ropes and juggling
 ## The planet of songs
 Dar-Benn hits only places that Carol loves. Next is Aladna, a water world where people speak by singing. Carol is, by law, married to its Prince **Yan**. They have to dance and sing. Dar-Benn arrives and pulls the sea into the sky. The Marvels lose, and she almost takes Kamala's band.
 On Fury's station people need to escape, and there are not enough ships. But **Goose**, the orange cat who is really an alien with tentacles in its mouth, has laid dozens of eggs. The kittens swallow the whole crew, and they are flown home in the cats' stomachs, while a song from the musical *Cats* plays.
+> dpjGzDvuueE | The kittens swallow the crew
 
 ## The sun
 Dar-Benn wants Earth's sun. The three Marvels fight her together, switching places so quickly that she cannot follow. They win, and Carol offers to help her. Dar-Benn grabs the second band and puts both on. The power kills her, and it tears a hole. It is not a hole between places. **It is a hole between universes.**

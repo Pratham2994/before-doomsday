@@ -18,6 +18,7 @@ The job is in a vault deep inside a mountain. Yelena must stop a thief. But four
 - **Ghost**, the woman who walks through walls, was sent to steal, and shoots Taskmaster in the head. Taskmaster is dead within a minute.
 In the middle of the fight a young man in hospital clothes falls out of a box. He says his name is **Bob**. He does not know how he got there.
 The doors close and the room begins to heat up. Then they understand. **They are the proof.** Val is burning them together with everything else. Ghost could leave alone, but they need each other to get out.
+> TD1Htfj785Y | They understand that Val wants them dead
 
 ## The touch
 Something strange happens when people touch Bob. They fall into their own worst memory. Walker sees himself shouting at his wife while his baby cries. Yelena sees the forest where, as a child in the Red Room, she led another little girl to her death.
@@ -34,15 +35,18 @@ Val has bought the old Avengers Tower and calls it the Watchtower. She tells Bob
 When the team breaks in, she is waiting with a drink. She introduces Sentry. He beats all of them without trying. He bends Walker's shield like paper, pulls off Bucky's metal arm, and catches bullets in his hand. They run.
 In the street they fall apart. Walker shouts at Bob's only friend, Yelena. Ghost leaves. Everyone goes a different way.
 Upstairs, Bob looks at Val and asks why a god should take orders from her. He takes her by the neck. Mel presses a kill switch, and he drops dead. For a moment it is over. Then something gets up. It is black like a hole in the shape of a man, with two small points of light for eyes. This is **the Void**, the part of Bob that hates himself.
+> bbC4MuEIsjY | The Void appears
 
 ## The shadow
 Yelena walks away, and Alexei follows her. In the middle of the street she finally breaks down. She says she is so alone, and all she does is sit, look at her phone, and think about every terrible thing she has done. Alexei tells her what he sees. She joined the football team as a goalkeeper because she wanted to be there when others made a mistake. When he looks at her, he does not see her mistakes. They hold each other.
+> _nH4li1sRcg | Yelena and Alexei in the street
 The Void floats over the city and lifts a hand. People turn into black shadows on the ground. They are not dead. Each one is trapped inside their worst memory. The others come back, and together they catch falling concrete and save people in the street. They cannot stop the darkness. Yelena looks at it and walks in alone.
 
 ## The rooms
 Inside, she walks from one bad memory to the next: the little girl in the forest, the killings, and herself drunk on a bathroom floor. She breaks through mirrors and finds Bob in a small attic. It is his childhood bedroom. Below it he can hear his father hitting his mother. He says this is the nicest room he has found. He has been hiding there.
 She tells him the truth: you cannot push it down, and you cannot hold it alone. You have to share it. The rest of the team falls through the walls one after another. They all came in after her.
 Bob leads them to his worst room, the laboratory in Malaysia where he was changed. The Void is there. He tells Bob that he is nothing and that nobody needs him. Bob attacks him and hits him again and again. With each punch, the blackness grows over Bob's own body. **Fighting himself makes it worse.** Yelena pushes through and puts her arms around him. Then Walker does, then Ghost, Bucky and Alexei. They hold on. The darkness lets go, and they are back on a sunny street in New York. Everyone who was a shadow is alive again. Bob remembers nothing.
+> N3hpS8Jhgh8 | They do not let Bob fight alone
 
 ## The New Avengers
 They go after Val, ready to arrest her. She leads them around a corner, through a curtain, and in front of the world's press. She smiles and presents her secret project: **the New Avengers.** The cameras flash. They are too surprised to speak. Yelena leans over and whispers to Val that they own her now.

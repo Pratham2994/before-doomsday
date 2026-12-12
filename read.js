@@ -5,7 +5,8 @@ const main = document.querySelector(".story");
 const head = document.querySelector(".head");
 
 // Each file in story/ calls story() with its text:
-// "# Section", "## Part", "- list item", and "@ Name | role" followed by "powers: ..." lines.
+// "# Section", "## Part", "- list item", "> youtube-id | what it shows",
+// and "@ Name | role" followed by "powers: ..." lines.
 function story(text) {
   const contents = [];
   const out = [];
@@ -29,6 +30,10 @@ function story(text) {
       const [name, role] = line.slice(2).split(" | ");
       out.push(`<section class="person-card">${heading(3, name)}<p class="role">${inline(role)}</p><dl>`);
       person = true;
+    } else if (line.startsWith("> ")) {
+      const [video, words] = line.slice(2).split(" | ");
+      const label = escapeHtml(words);
+      out.push(`<figure class="clip"><button type="button" data-video="${video}" aria-label="Play the clip: ${label}"><img src="https://i.ytimg.com/vi/${video}/hqdefault.jpg" alt="" width="480" height="270" loading="lazy"></button><figcaption>${label} <a href="https://www.youtube.com/watch?v=${video}" target="_blank" rel="noopener">Open on YouTube</a></figcaption></figure>`);
     } else if (isItem) {
       if (!list) { out.push("<ul>"); list = true; }
       out.push(`<li>${inline(line.slice(2))}</li>`);
@@ -41,10 +46,24 @@ function story(text) {
   document.querySelector(".contents ul").innerHTML = contents
     .map(([level, words, anchor]) => `<li${level === 3 ? ' class="sub"' : ""}><a href="#${anchor}">${escapeHtml(words)}</a></li>`).join("");
   if (title) main.querySelector("[data-done]").addEventListener("change", e => setDone(id, e.target.checked));
+  main.addEventListener("click", e => {
+    const button = e.target.closest("[data-video]");
+    if (button) button.replaceWith(player(button));
+  });
   const isBack = performance.getEntriesByType("navigation")[0].type !== "navigate";
   if (location.hash && !isBack) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   markPlace();
   for (const type of ["scroll", "hashchange"]) addEventListener(type, markPlace);
+}
+
+// Nothing but the picture comes from YouTube until the reader starts a clip.
+function player(button) {
+  const frame = document.createElement("iframe");
+  frame.src = `https://www.youtube-nocookie.com/embed/${button.dataset.video}?autoplay=1&rel=0`;
+  frame.title = button.getAttribute("aria-label");
+  frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  return frame;
 }
 
 function ending() {

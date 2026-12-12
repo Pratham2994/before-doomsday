@@ -29,6 +29,7 @@ The papers call him Iron Man. S.H.I.E.L.D. has written him a story: the suit is 
 # End credits
 ## Post-credits
 A man with an eyepatch is standing in his dark living room. You think you're the only superhero in the world? You have become part of a bigger universe. You just don't know it yet. He is **Nick Fury**, and he is here to talk about the **Avengers Initiative**. This scene started the MCU.
+> fNj7ykvewGE | Nick Fury waits in the dark
 
 # Characters
 @ Tony Stark (Iron Man) | played by Robert Downey Jr.

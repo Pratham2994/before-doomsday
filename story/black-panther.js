@@ -11,6 +11,7 @@ Oakland, California, 1992. King **T'Chaka** visits his brother **N'Jobu**, a spy
 It is one week after T'Chaka died in [[civil-war]]. His son **T'Challa** will be king. With **Okoye**, the general of the royal female guard, he picks up **Nakia**, a spy whom he still loves. She wants Wakanda to help refugees.
 At a waterfall any tribe can challenge him. M'Baku of the Jabari walks out of a cave. He complains that a child, Shuri, who laughs at tradition, controls their technology. They fight with no powers. M'Baku nearly wins. T'Challa hears his mother call to him to show them who he is. He holds M'Baku over the edge and tells him that his people need him. M'Baku gives up.
 T'Challa drinks the herb and meets his dead father under a purple sky. He asks how to be a good king. His father says that it is hard for a good man to be king.
+> VM0IfxMGJE8 | T'Challa meets his father
 
 ## Shuri's laboratory
 **Shuri** is 16 and the smartest person in the country. She shows her brother silent shoes that she calls sneakers, and two new suits. One comes out of a necklace. It takes in every hit and gives it back as purple energy. She asks him to kick it. He flies across the room. She records it and laughs.
@@ -18,6 +19,7 @@ T'Challa drinks the herb and meets his dead father under a purple sky. He asks h
 ## Klaue and a stranger
 In a museum in London a young American in a nice jacket looks at African masks. He tells the woman there that her ancestors stole them and that she has drunk poison. He is with Klaue, and they take an old vibranium axe. His name is **Erik Stevens, called Killmonger**. He was a soldier who cut a scar into his skin for every person that he killed.
 T'Challa, Okoye and Nakia go to South Korea to catch Klaue. He has a cannon in his arm. There is a chase through the city at night. Shuri drives a car from her laboratory in Wakanda by remote control. T'Challa could kill Klaue but the whole street is filming, so he lets a CIA man, **Everett Ross**, have him. Killmonger frees Klaue, and Ross is shot while he protects Nakia. T'Challa takes Ross home to save his life. He also sees that Killmonger wears a royal ring.
+> oTa63T0DeZE | The car chase in South Korea
 The old priest **Zuri** admits it. In 1992 T'Chaka killed his own brother N'Jobu, to stop him. **N'Jobu had a son. They left him behind in America.**
 
 ## The cousin

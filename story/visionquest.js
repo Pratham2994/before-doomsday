@@ -13,6 +13,7 @@ Wanda's magic also made two boys, **Billy** and **Tommy**. They vanished too. Bu
 Vision lives in Edinburgh in Scotland and looks like a human man. He works in a pub that he and Wanda used to visit. The owner is a woman named **Fiona**. He is polite and a little strange, and he is trying to learn how people work.
 Inside his head there is a place, the **Mindspace**. All the old computer voices of Tony Stark live there and look like people: **J.A.R.V.I.S.**, the perfect butler; **F.R.I.D.A.Y.**; **E.D.I.T.H.**; and the clumsy robot arms **D.U.M.-E.** and **U.** They coach him through normal conversations. They also guard a prisoner in there: **Ultron**, in human form. He reads, he makes sharp remarks, and he says that he understands people better now.
 Vision looks through the memories of his old self. But he refuses to look at the ones from the false town. He says that they were not real. Ultron says that he is hiding from something.
+> iqVXlh6kexo | Vision tells his own history
 Armed men attack the pub. Their leader is a bounty hunter named **Paladin**, and somebody has paid him a lot for Vision. Fiona is killed. Vision runs. Soon the voices discover that Ultron told Paladin where they were.
 In London, Paladin catches a young thief named **Thomas Shepherd**. He tells everyone that his real name is **Tommy Maximoff** and that he is Vision's son.
 

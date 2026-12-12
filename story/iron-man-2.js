@@ -10,6 +10,7 @@ He thinks he will die soon. So he gives **Pepper** his whole company, gives away
 
 ## Whips
 In Monaco he drives in the car race himself, on a whim. A man walks onto the track with two whips of lightning and cuts his car in half. It is Ivan. Tony wins with a suit that folds out of a case. In the cell Ivan tells him that if you can make God bleed, people will stop believing in him. There will be blood in the water, and the sharks will come. Hammer is the first shark. He gets Ivan out of prison and has him build suits for him. Ivan only wants his bird.
+> XqzPe--I9OE | The attack in Monaco
 At his last birthday party Tony is drunk and flies around in the suit and shoots at bottles. His friend **James Rhodes** has had enough. He puts on an older silver suit and fights him through the house. Then he flies off with it to the army. Hammer fills it with guns, and it becomes **War Machine**.
 
 ## The father's secret

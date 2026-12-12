@@ -10,6 +10,7 @@ In 1996 he looked for **Ta Lo**, a hidden village full of magic animals. At the 
 ## Shaun
 San Francisco, today. **Shaun** is a young man who parks cars at a hotel. His best friend **Katy** does the same. They have good degrees, go to karaoke instead of sleeping, and her family asks them every day when they will grow up.
 On the bus, men ask for the green pendant around Shaun's neck. His mother gave it to him. He says no, and one of them hits him. Then Shaun moves, and Katy does not recognize him. He fights five trained men in a moving bus, off the walls and through the windows. One of them, **Razor Fist**, has a glowing blade for a hand and cuts the bus in half. Katy drives it without brakes. The men get the pendant.
+> YXV0zndSYKo | The fight on the bus
 Shaun tells her the truth on the plane. His name is **Shang-Chi**. His father trained him from the age of seven to kill. When he was 14, his father sent him to murder the man who had killed his mother. He went and did not come back. He thinks that they are going after his sister next.
 
 ## The sister
@@ -29,6 +30,7 @@ They train for two days. Katy learns to shoot a bow. Nan teaches Shang-Chi his m
 The Ten Rings army arrives. Shang-Chi meets his father in front of the gate. Wenwu knocks him into the lake, and he sinks. He sees his mother in his mind. Below him something opens its eyes: **the Great Protector**, a white and red water dragon. It lifts him out of the lake.
 Meanwhile Wenwu hits the gate with the rings again and again. Small monsters fly out and take the souls of people on both sides, so both armies have to fight together. Razor Fist joins the village.
 Shang-Chi comes back. This time he fights like his mother. Five of the rings leave his father's arms and circle around him in gold. He could win. He lowers his hands. For a second Wenwu sees what he has done. The gate breaks, and the huge monster catches Wenwu. With his last strength he gives his son all ten rings. Then it takes his soul.
+> l66NJcjEy1k | Father against son
 The Dweller fights the dragon over the lake and begins to eat its soul. Katy shoots an arrow into the monster's throat. Shang-Chi rides the dragon, sends the ten rings into its mouth, and blows it apart from inside.
 At night they put lights on the lake for the dead.
 

@@ -16,12 +16,14 @@ One after another, the future Avengers die before they meet. The killer is **Han
 **The most important episode.** Christine dies in the car crash. Strange uses the Time Stone to save her, again and again, and she always dies. It is an **absolute point**: without her death he would never have become a sorcerer. He does not accept it. He swallows one magic being after another for their power and brings her back. Reality cannot bear it. His whole universe melts. He begs the Watcher for help, and the Watcher says no. In the end **Strange Supreme** sits alone in a tiny glass bubble, the last thing left of his world.
 ## Zombies
 Hank brings a virus back from the Quantum Realm. The Avengers become zombies. Vision can heal people with the Mind Stone, but he has been feeding them to a zombie Wanda. He tears the stone out of his own head. Hulk stays behind to hold Wanda back. Peter, T'Challa and the living head of Scott Lang fly to Wakanda with the stone, and a zombie Thanos is waiting there. This goes on in [[marvel-zombies]].
+> V2fIBIL-QxU | The zombies
 ## Killmonger saves Tony
 He becomes Tony's friend, kills him, Rhodes and T'Challa, and is made the new Black Panther. Shuri and Pepper find out.
 ## Thor, the only child
 Without Loki, Thor is a party prince. His party nearly destroys the Earth, until Captain Marvel and his mother stop him. At the end there is an **Ultron with all six stones**.
 ## Ultron wins
 This Ultron got Vision's body and killed everything on Earth, then in the universe. He hears the Watcher talk. He breaks through into the space between the worlds and fights him through universe after universe. Only Natasha and Clint are left in his world. The Watcher breaks his oath and asks the lonely Strange Supreme for help.
+> 0tMMzqWIbcw | Ultron against the Watcher
 ## The Guardians of the Multiverse
 The Watcher picks Captain Carter, Star-Lord T'Challa, Thor, Killmonger, a Gamora who killed Thanos, and Natasha. Natasha shoots an arrow with the mind of the Hydra scientist **Zola** into Ultron, and it destroys him from inside. Then Killmonger and Zola fight over the stones. Strange and the Watcher lock both of them up, frozen, and Strange guards them. Natasha gets a new home in the world where all the other Avengers were murdered.
 

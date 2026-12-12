@@ -12,7 +12,9 @@ Five months later, he sends Sam to Mexico. A criminal group called **Serpent**, 
 
 ## The White House
 Sam and Joaquin train with Isaiah, who is old, proud and careful. Sam persuades him to come to a party at the White House. Isaiah wears his best suit. He does not trust that house.
+> otYSl7WA85w | Sam, Joaquin and Isaiah
 Ross takes Sam aside and asks him to rebuild the Avengers. Sam asks who would be in charge if they disagree. Ross once wrote the law that split the team in [[civil-war]].
+> Ju1COoyZ2y0 | Ross wants the Avengers back
 Then Ross tells the world leaders about the new metal. **Adamantium** is stronger than vibranium, and the island is full of it. He wants a treaty so every country gets a share. An old song starts to play over the speakers, "Mr. Blue" by the Fleetwoods. Isaiah's face goes blank. He and four other men pull out guns and shoot at the president.
 Ross lives. Outside, Isaiah wakes up as if from sleep, does not know what happened, and asks them not to shoot his good suit. They put him back in a cell.
 Ross tells Sam they will not work together after all. Sam starts his own search.
@@ -26,6 +28,7 @@ Sterns turns the guards into his puppets and walks out. Sam and Joaquin fight th
 ## Almost a war
 Sterns has made Japan believe that America stole its adamantium. American and Japanese warships meet at Celestial Island. Sam calls Ross, and Ross finally tells him the truth. He was dying of a weak heart. Sterns' pills kept him alive, and he only wanted to live long enough to see Betty again.
 Two American pilots under mind control start to shoot at Japanese ships. Sam and Joaquin fly up and stop the planes and missiles with their bodies and wings. They prevent a war. But a missile explodes next to Joaquin, and he falls into the sea, badly burned.
+> qZVKvrHHGw4 | The fight in the air
 
 ## Two friends
 Joaquin is in surgery. Sam sits in the hospital and blames himself. He thinks he should have taken the super soldier serum, because then he would be enough. **Bucky Barnes** comes in, dressed for his election campaign, and sits with him. He says that Steve gave people something to believe in, but Sam gives them something to aim for.
@@ -34,6 +37,7 @@ Joaquin is in surgery. Sam sits in the hospital and blames himself. He thinks he
 Sterns visits Sam's side with one more plan. The pills were full of gamma radiation, and they have been building up in Ross's body for years. Anger will do the rest. Sterns gives himself up and is arrested. He has already won.
 Ross stands in front of the White House to tell the press about peace. Sterns plays a secret recording to everyone, in which Ross admits what he did. Reporters shout questions. Ross tries to stay calm. His eyes glow, the stage breaks, and he turns into a giant **Red Hulk**. He takes a flagpole and destroys part of the White House.
 Sam cannot beat him by strength. He leads him away to the park with the cherry trees, where Ross used to walk with Betty when she was small. The monster is still furious. They fight until all the petals are on the ground. Sam loses his wings and puts down his shield. He tells Ross that Betty wants to see him change. If he wants to show everyone he is a better man, this is the time. The red color fades. An old man sits on the grass.
+> sVIUkLhSDuM | Sam against the Red Hulk
 
 ## After
 Ross steps down and goes to the Raft, a prison in the sea. The treaty passes. Isaiah is free. Betty visits her father, and he is at peace for the first time.

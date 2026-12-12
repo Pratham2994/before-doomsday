@@ -20,6 +20,7 @@ Kang visits Scott in his cell. He has killed so many Avengers that he mixes them
 
 ## The storm of Scotts
 Scott shrinks and goes into the giant core. Inside, every possible choice creates another version of him. Soon there are thousands of Scotts, all confused. They remember one thing that they have in common, Cassie. They climb on top of each other like ants until one can reach the top. Hope flies in, and together they shrink the core.
+> 3SgL3ygGm1s | Thousands of Scotts
 Kang breaks the deal, takes the core and Janet, and leaves the others to die. Hank arrives with his ants. They were pulled down with the family, but time moves differently for them. They lived through a thousand years in one day and built a great civilization.
 
 ## The war for the city

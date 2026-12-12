@@ -9,6 +9,7 @@ The Kree are at war with the **Skrulls**, green aliens with pointed ears who can
 
 ## 1995
 She crashes through the roof of a video shop in Los Angeles. A young agent with two eyes and hair comes to ask questions: **Nick Fury**, with the new man **Coulson**. He does not believe in aliens until a Skrull who looks like Coulson sits next to him in the car. Vers fights an old lady in a train. The old lady is a Skrull.
+> 19QDH3EJH5c | The fight with the old lady
 The two of them become a good team. They are looking for a secret laboratory of **Dr. Wendy Lawson**, the woman from her dreams. On an air base they find out that Lawson died in a plane crash in 1989. The pilot was also thought to be dead. There is a photo of the pilot. **It is Vers.** They also find a ginger cat, **Goose**, and Fury talks to it in a baby voice.
 
 ## Her name

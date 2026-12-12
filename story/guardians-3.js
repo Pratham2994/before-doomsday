@@ -13,6 +13,7 @@ Rocket solved a problem that the High Evolutionary could not solve. The man was 
 
 ## The search
 The Guardians break into the company's headquarters, which is made of living flesh. The other **Gamora** helps them, for money. She belongs to the Ravagers, a family of pirates. Peter tells her what they once had. She says that this was not her. It sounds nice, though.
+> USJhA8XJ1h4 | Peter tells Gamora that he misses her
 They follow the trail to **Counter-Earth**. It looks like an American suburb, but the people are animals with clothes. The High Evolutionary is not happy with it either, so he burns the whole planet with everyone on it and leaves in his ship. Adam's mother, the golden queen **Ayesha**, dies there in front of him. Peter gets the code at the last moment. **Nebula**, **Drax** and **Mantis** go on board to save them and end up with a group of monsters. Mantis tells them that the monsters are only scared, and they ride out on them.
 Rocket's heart stops. He sees a white light and his three friends. He wants to go with them. Lylla tells him that he has a purpose here. The story has been yours all along, you just didn't know it. Peter brings him back.
 

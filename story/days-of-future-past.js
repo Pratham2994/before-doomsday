@@ -17,6 +17,7 @@ The school is closed and full of weeds. A young man with glasses opens the door:
 ## The fastest boy alive
 Young **Erik** is in a cell made of concrete, a hundred floors under the Pentagon. They say that he killed President Kennedy by bending the bullet. He says that he tried to save him, because Kennedy was a mutant.
 They need help. A teenager named **Peter (Quicksilver)** lives in his mother's basement and steals things, because he moves so fast that the world stands still for him. In the Pentagon kitchen guards shoot at them. The bullets hang in the air. Peter puts on his headphones, runs along the walls to a soft old song, tastes the soup, moves the bullets with a finger, and gives a guard a push. Then time goes on, and everyone falls down. He mentions that his mother once knew a man who could move metal. Magneto is his father, and neither says it.
+> 71oISCSiT0I | Quicksilver in the kitchen
 On the plane Charles and Erik scream at each other about everything that they have lost.
 
 ## Paris

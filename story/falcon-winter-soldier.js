@@ -5,6 +5,7 @@ Four people from this series are in Doomsday: **Sam Wilson**, **Bucky Barnes**, 
 # The full story
 ## Episode 1: New World Order
 It is six months after [[endgame]]. **Sam Wilson**, the Falcon, flies on a secret mission over Tunisia and saves a soldier in the air. His helper on the ground is the young officer **Joaquin Torres**.
+> bA10OW0hOEg | Sam and Joaquin Torres
 Old Steve Rogers gave Sam the shield. Sam thinks that it belongs to someone else. He gives it to a museum. His friend James Rhodes asks him why he did not take it.
 **Bucky Barnes** has nightmares. Hydra made him kill people for decades, and he remembers all of them. The government has forgiven him as long as he sees a therapist. He has a list of people to make peace with. Once a week he eats with an old man, Yori, whose son died many years ago. Bucky killed the son. He cannot say it.
 Sam goes home to Louisiana. His sister Sarah is losing the family's boat. The bank manager wants a photo with him and says no to the loan. Five years dead means no income.

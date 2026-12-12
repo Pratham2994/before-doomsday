@@ -16,9 +16,11 @@ Thanos crushes the cube and puts on the Space Stone. Loki offers to serve him, h
 Hulk crashes through the roof of Doctor Strange's house and turns back into **Bruce Banner**. He says one thing: Thanos is coming.
 **Doctor Strange** finds Tony in a park, where he is talking to Pepper about having a baby. Strange wears the Time Stone around his neck. **Vision**, a gentle machine man, has the Mind Stone in his forehead. Both are on Earth. Tony takes out an old phone with one number in it. It is Steve's. He does not call in time.
 A huge ring-shaped ship comes down. Two of Thanos' "children" step out: thin, polite **Ebony Maw**, who moves things with his mind, and the giant **Cull Obsidian**. Bruce tries to become Hulk and cannot. Hulk is scared and says no. Maw catches Strange and flies off with him. Tony and **Peter Parker**, who skipped a school trip for this, hide on the ship. Wong stays to guard the house. Bruce picks up the phone and calls Steve.
+> CCWEkf24Mew | The fight in New York
 
 ## The Guardians find Thor
 In space the **Guardians of the Galaxy** answer a call for help and find Thor floating among the dead, alive. **Gamora**, who was raised by Thanos, explains his plan. Thor makes a plan of his own. He will go to Nidavellir, the place where his hammer was made, and get a weapon that can kill Thanos. **Rocket** and the teenage tree **Groot** go with him.
+> mWWf8zgh5Dk | The Guardians find Thor
 The others, **Quill**, Gamora, **Drax** and **Mantis**, fly to Knowhere to protect the Reality Stone. On the way Gamora tells Quill to kill her if Thanos takes her, because she knows a secret. He promises.
 
 ## Scotland
@@ -31,6 +33,7 @@ On his ship she says she does not know where the Soul Stone is. Thanos shows her
 
 ## Three groups
 **In space:** Maw tortures Strange. Peter remembers an old horror movie, and they blow a hole in the ship. Maw is sucked out. Tony decides to fly to Titan and surprise Thanos at home. Strange says that he will let Tony and Peter die before he gives up the Time Stone. Tony makes Peter an Avenger.
+> GyQVFOTmSC0 | Peter meets Doctor Strange
 **Nidavellir:** the forge is cold. Its king, **Eitri**, made the glove because Thanos promised to spare his people, and then Thanos killed them anyway and destroyed Eitri's hands. Thor holds the forge open with his own body, and the heat of a star burns him until he almost dies. The new axe has no handle. Groot looks up from his game, cuts off his arm and gives it to him. The axe, **Stormbreaker**, flies to Thor's hand.
 **Titan:** Tony, Peter and Strange fight the Guardians by mistake and then team up. Strange looks through 14,000,605 futures. They win in one.
 
@@ -51,6 +54,7 @@ In Wakanda, the enemy reaches Vision before Shuri can finish. The heroes kill al
 He goes through everyone. Steve holds back the glove with both hands for a second, and Thanos looks surprised. Vision asks Wanda to destroy the stone. Only her power can do it. She cries, holds Thanos back with one hand and kills the man she loves with the other. The stone breaks.
 Thanos touches her hair and says that he understands. Then he turns back time with the Time Stone. Vision is alive again. Thanos tears the **Mind Stone** out of his head.
 Thor's axe hits him in the chest. Thor pushes it in and tells him that he had sworn to kill him. Thanos tells him that he should have aimed for the head, and **he snaps his fingers**.
+> 8BLyXCJis_I | The snap
 For a moment he is in a red place with a little girl. It is Gamora as a child. She asks what it cost. Everything, he says.
 Thanos disappears. It is quiet. Bucky says Steve's name and turns to dust. Then T'Challa, Groot, Wanda, Sam. On Titan: Mantis, Drax, Quill, Strange. Peter feels it coming and holds on to Tony. He says he does not want to go. Then Tony's hands are empty.
 Steve sits down next to Vision's grey body. On a quiet green planet, Thanos sits in front of his house, watches the sun come up, and smiles.

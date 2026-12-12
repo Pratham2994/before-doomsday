@@ -16,6 +16,7 @@ Rocket, Groot and Nebula were attacked by **Yondu's** pirates. The other Ravager
 
 ## Ego's plan
 Ego tells Peter about his purpose. The flowers are parts of himself. He planted them on thousands of worlds, and when they grow, he will become everything. Alone he is too weak. He needs a second Celestial. He had many children with many women, and Yondu brought them to him. None had the light, and their bones lie in a cave. Only Peter has it. Peter sees eternity and forgets his friends. Then Ego mentions that he loved Meredith so much that he would have stayed with her, so **he put the tumor in her head**. Peter shoots at him at once. Ego breaks his tape player and uses him as a battery. On Earth a blue mass swallows a town.
+> eyYjvWhAFsw | Ego tells Peter the truth
 The friends come together. Rocket builds a bomb from the batteries. Little Groot has to put it on the brain, and there is a button that he must not press. Drax nearly drowns and tells Mantis, who keeps Ego asleep, that she is beautiful, on the inside. Peter hears Yondu: I don't fly my arrow with my head, boy. I use my heart. He thinks of his mother and friends and fights Ego with the same power, as a huge Pac-Man.
 Groot presses the right button. If the planet dies, Peter will be like everyone else. What's so wrong with that?
 

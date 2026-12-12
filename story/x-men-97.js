@@ -9,6 +9,7 @@ This page tells both seasons.
 
 ## Episode 1: To Me, My X-Men
 A year ago a man tried to kill **Charles Xavier**. Aliens took him away to heal him, and the world thinks that he is dead. **Cyclops** now leads the X-Men. They save a young mutant, **Roberto**, from people who hate them and use weapons from old Sentinel robots. They catch the inventor **Trask** in a desert and destroy the last robot factory, in a wonderful fight. Cyclops and **Jean**, who is pregnant, want to leave the team. Then **Magneto** comes through the door. He has Xavier's will. Everything that Charles built now belongs to him.
+> cGRHbwdRjNk | The X-Men against the Sentinels
 ## Episode 2: Mutant Liberation Begins
 Magneto tries to live as Charles wanted. He does not kill and goes to court in front of the United Nations. A masked man shoots at him with a ray that takes away powers. **Storm** steps in front of him and loses the sky. Jean has her baby, **Nathan**, in the same hour. Then another woman stands at the door. She looks exactly like Jean.
 ## Episode 3: Fire Made Flesh

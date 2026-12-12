@@ -20,6 +20,7 @@ The night before, Erskine tells Steve a story. He made a serum once before, and 
 
 ## Captain America
 In a secret laboratory under a shop in Brooklyn, they put Steve in a metal case, inject the serum, and shine special light on him. He screams, and Peggy wants to stop it. He tells them to go on. The case opens. He is tall and strong. Peggy touches his chest without thinking.
+> dmb2k5e-_w4 | Steve goes into the machine
 A Hydra spy in the room shoots Erskine. The old man points at Steve's heart and dies. Steve runs after the spy without shoes, through the streets, over cars and into the water. The last bottle of serum breaks, and the spy kills himself with poison. **Nobody can make another Steve.**
 The army wanted thousands of soldiers, and they have one. So a senator puts him in a silly costume with wings on the mask, and he sells war bonds on stage with dancing girls. He hits an actor who plays Hitler more than 200 times. Children love him. Real soldiers in Italy throw tomatoes at him.
 
@@ -36,11 +37,13 @@ They destroy one Hydra base after another. Red Skull builds weapons with the pow
 
 ## The train
 In 1945 they attack a train in the Alps to catch Zola. Inside, a Hydra soldier blows the side of the train open. Bucky picks up the shield and is thrown out. He hangs on a metal bar. Steve reaches for him. The bar breaks, and **Bucky falls** into the snow far below. Nobody could live through that.
+> THJ1kTC6UFs | Steve and Bucky on the train
 Steve sits in a bombed pub and tries to get drunk. His body no longer lets him. Peggy tells him to respect Bucky's choice. He says that he will not stop until all of Hydra is dead or caught.
 
 ## The plane
 Zola tells them the plan. Red Skull will bomb the cities of America with a giant plane, the Valkyrie. They attack his last base. The plane is already moving. Phillips drives a car next to it, and Peggy kisses Steve before he jumps.
 In the cockpit Steve and Red Skull fight. The machine that holds the Tesseract breaks. Red Skull picks up the cube with his hand. A window to the stars opens above him, and blue light takes him away. (He was sent to the planet Vormir. You see him again in [[infinity-war]].) The cube burns through the floor and falls into the ocean.
+> 1iDIXDgXyXY | Steve against Red Skull
 The plane flies towards New York, and Steve cannot turn it. He calls Peggy on the radio. She says they can find a safe place to land. There is no time. He has to put it in the water. They make a date. Next Saturday, eight o'clock, the Stork Club. He does not know how to dance. She will show him. They can have the band play something slow. The radio goes quiet. She says his name, again and again.
 The war ends. In a pub the Commandos raise a glass to the captain. Howard Stark finds the cube at the bottom of the sea. He never finds Steve.
 

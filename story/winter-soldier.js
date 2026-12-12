@@ -15,6 +15,7 @@ He goes to the museum and stands in front of his own story. He visits **Peggy Ca
 Fury cannot open the files that Natasha took, and this worries him. He asks **Alexander Pierce**, his old friend and boss, to delay the ships. On the street false policemen attack his car. He escapes, until a man in a black mask with a **metal arm** stands in front of him and flips the car with a bomb.
 That night Steve finds Fury in his flat. Fury shows him on a phone that ears are everywhere, and S.H.I.E.L.D. has an enemy inside. Bullets come through the wall. Fury gives Steve a data stick and tells him to trust no one. Steve chases the shooter over the roofs and throws his shield. The man catches it with his metal hand. In the hospital Fury dies.
 Steve hides the stick. Pierce asks him why Fury was in his flat. Steve says only what Fury told him. He walks into a lift. More and more agents get in. He looks at their hands and asks if anyone wants to leave before they start. He beats ten men in a lift, breaks the glass and jumps.
+> KYATf2A5GCQ | The fight in the lift
 
 ## The ghost
 Now he is hunted. Natasha knows who the shooter is. Most spies think that he is a legend: **the Winter Soldier**. He has killed two dozen important people in 50 years. He once shot through her to kill a man. She shows the scar.
@@ -25,6 +26,7 @@ They knock on the only door they can think of. Sam lets them in without a questi
 ## The mask falls
 They catch an agent named Sitwell and drop him from a roof until he talks. Zola wrote a program that reads everybody's bank data, messages and votes, and says who could be a danger to Hydra, now or later. The warships will kill them all, 20 million people. Names on the list: Tony Stark, Bruce Banner, a man called Stephen Strange.
 On a highway the Winter Soldier throws Sitwell into a truck and tears the steering wheel out of their car. He and Steve fight with knives in the street, very fast. The mask falls off. Steve stops moving. **Bucky?** Who the hell is Bucky, the man says.
+> V9bSSD-As6w | Steve against the Winter Soldier
 Zola's experiments kept him alive after he fell from the train. Hydra gave him a metal arm, wiped his memory, and froze him between missions. In a bank, Pierce prepares him for the next one. Bucky says that he knew the man on the bridge. Pierce has his mind wiped again. He puts the mouth guard in himself.
 **Maria Hill** saves Steve and the others. She takes them to a hidden room. Fury is alive. He faked his death.
 

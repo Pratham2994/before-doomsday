@@ -52,6 +52,7 @@ They have only enough Pym Particles (the liquid that lets people shrink) for one
 Steve, Tony, Scott and Hulk land in the middle of the old battle.
 Hulk goes to the roof of a magic house to ask for the Time Stone. **The Ancient One**, the teacher of Doctor Strange, knocks his spirit out of his body with one push. She explains that if she gives the stone away, her own world will have nothing to protect it. Hulk promises to bring it back to this very moment. She still refuses, until he says that **Doctor Strange** gave the stone to Thanos by choice. She knows Strange will be the best of them, so he must have had a reason. She hands it over.
 Steve walks into a lift full of secret Hydra agents, whispers their own greeting to one of them, and walks out with Loki's sceptre, which holds the Mind Stone. Then he meets his younger self, who thinks he is Loki in disguise. They fight. Steve wins by telling him that Bucky is alive, and knocks him out.
+> sfsMq3DWZHg | Steve against Steve in 2012
 Downstairs, Scott gives the younger Tony a small heart attack so the older Tony can grab the case with the Tesseract. That is the blue cube that holds the Space Stone. It almost works. Then the 2012 Hulk, angry because he had to take the stairs, smashes through the door. The case slides across the floor and stops at the feet of **Loki**, who is in handcuffs. Loki picks up the cube and disappears.
 **This is the most important mistake in the movie.** This Loki never goes to prison, never makes peace with Thor and never dies. His story goes on in [[loki-1]].
 
@@ -73,12 +74,14 @@ Clint wakes up in shallow water with the stone in his hand.
 ## The second snap
 Everyone comes back except Natasha. The stone cannot return her. They sit by the lake and try to understand it.
 Tony builds a new glove that holds all six stones. Thor begs to do it, to fix what he broke. Hulk says no. The stones give off mostly gamma radiation, the same thing that made him, so he has the best chance to live through it. He puts the glove on, screams, and snaps. His arm burns black.
+> IYOrqTGXzGs | Hulk snaps his fingers
 It is quiet. Then Clint's phone rings. It is his wife. Birds are back in the trees outside.
 A moment later, missiles destroy the whole base. The false Nebula has opened the time machine and brought the 2014 Thanos, his ship and his entire army into the present.
 
 ## The last battle
 Tony, Thor and Steve find Thanos sitting in the dust, waiting. He is worse than the one they killed. He has seen that people will always remember what they lost, so this time he plans to destroy the whole universe and build a new one that knows nothing.
 He beats all three of them. He is pushing a blade into Thor's chest when Mjolnir hits him and flies back into **Steve's hand**. Only someone worthy can lift it. Thor shouts that he knew it. Steve calls down lightning and nearly wins, until Thanos breaks his shield with a sword.
+> 5v0ZA47ZL8Y | Steve lifts the hammer
 Steve stands up alone in front of the whole army and tightens the strap on half a shield. Then he hears a voice in his ear. It is **Sam Wilson**, with the same joke from the day they met in [[winter-soldier]]. A golden circle opens behind him. Then another, then dozens. Every hero who was dust walks out with an army behind them: Wakanda, the sorcerers, Asgard, the Guardians. Steve finally gives the order: "Avengers, assemble."
 The fight turns into a race to keep the glove away from Thanos. Hawkeye passes it to **Black Panther**, then **Spider-Man** carries it, then **Captain Marvel**.
 **Wanda Maximoff** finds Thanos. He killed the man she loved, and this version of him does not even know who she is. She breaks his sword and lifts him off the ground. He is so scared that he orders his ship to fire on his own soldiers.
@@ -87,6 +90,7 @@ Elsewhere, the good Nebula persuades the 2014 **Gamora**, her sister, to change 
 ## Tony's choice
 Thanos gets the glove on. Doctor Strange once saw 14 million futures and only one win. He looks at Tony and holds up one finger. This is the one.
 Tony jumps at Thanos and is thrown off. Thanos snaps. Nothing happens. The stones are gone from the glove. They are on the back of Tony's hand. Tony tells him who he is, Iron Man, and snaps.
+> yy98fTCa8SM | Tony's answer to Thanos
 Thanos watches his army turn to dust. He sits down, and then he is dust too.
 The power was too much for a normal body. Rhodes reaches Tony first, then Peter, who cries, then Pepper. She tells him they will be fine and that he can rest. The light in his chest goes out.
 

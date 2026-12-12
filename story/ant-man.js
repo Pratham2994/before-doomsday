@@ -23,6 +23,7 @@ Cross puts on the Yellowjacket. They fight inside a falling suitcase, on a phone
 
 ## In Cassie's room
 Cross goes to Scott's little girl. The last fight is on a toy train. From close up it is a disaster with a giant engine. From far away, a small train falls off the rails with a quiet "dink." An ant and the engine grow to full size and go through the wall of the house.
+> PtYHtRfqRJE | The fight on the toy train
 Cross's suit cannot be broken from outside. Scott sees only one way. He has to be small enough to go between the atoms. Hank had told him never to turn off the limit. He looks at Cassie and does it. He destroys the suit from inside, and Cross is crushed into a point.
 Scott falls smaller and smaller, through colors and patterns, until there is silence. There is no time there. Then he hears her voice: Daddy. He puts a Pym disc for growing into his suit, and it throws him back out. **He is the first person to return from the Quantum Realm.** Hank looks at the ground with new hope. Perhaps Janet is still alive.
 

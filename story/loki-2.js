@@ -10,10 +10,12 @@ At the end of [[loki-1]], Sylvie killed He Who Remains. The single timeline brok
 Loki runs from soldiers who think he is a stranger. Then his body stretches like rubber, it clearly hurts, and he snaps into another time. This keeps happening. Now he understands where he was. He was not in another universe. He was in the TVA's **past**, when He Who Remains still ruled it openly and before everybody's memory was wiped.
 In the present he finds **Mobius** and **B-15**. He tells them about He Who Remains and his dangerous variants. The TVA's leaders are arguing about what to do with all the new branches. Millions of people live on them. B-15 says they cannot kill them any more. **General Dox** does not agree. She arms her soldiers and says they are going to look for Sylvie.
 Loki and Mobius go to the basement to find **Ouroboros**, or **O.B.**, the repairman. He wrote the TVA handbook, and nobody has visited him for 400 years. He calls Loki's problem **time slipping**. He also shows them why the building shakes. The **Temporal Loom** is a giant machine that turns raw time into the timeline. It was built for one line. Now it has thousands, and it is going to explode.
+> zNbG0Q74JMM | Loki and Mobius meet O.B.
 To cure Loki, Mobius must walk out in a heavy suit towards the Loom with a special device. At the same moment Loki must prune himself, wherever he is in time. Loki slips to the future. The TVA is empty and alarms are ringing. He sees Sylvie in a lift, a phone rings, and somebody prunes him from behind. The device pulls him home in the last second.
 
 ## Episode 2: Breaking Brad
 They look for **Hunter X-5**, who was sent after Sylvie and never came back. They find him in London in 1977. He calls himself Brad Wolfe and is a film star on the red carpet. He likes his stolen life and does not want to go back.
+> wv6l6FIJkAY | The chase after X-5 in London
 Brad is good at hurting people with words. He makes Mobius lose his temper by asking about the life he was taken from. Loki and Mobius eat pie and calm down. Then Loki frightens Brad with a machine that makes a box smaller and smaller, and Brad tells them where Sylvie is.
 She works at a McDonald's in Oklahoma in 1982. She likes it. People are kind to her there, and nobody is chasing her. She wants nothing to do with the TVA.
 But Sylvie enters Brad's mind, and a secret comes out. General Dox plans to bomb all the new branches. They rush to stop her and mostly fail. On the screens, line after line goes dark. Each one was a world. B-15 can hardly speak: those were people. Sylvie looks at them all, says that the TVA is rotten, and goes back to her job. In her pocket she has the time device of He Who Remains.
@@ -47,6 +49,7 @@ He goes back to the moment when Sylvie killed He Who Remains, and tries to stop 
 He asks Mobius for advice, in the room where they first talked. Mobius tells him that most purpose is more burden than glory, and you choose the burden you can carry. He asks Sylvie. She says that sometimes it is right to destroy something, if you can put something better in its place.
 Loki walks back to the Loom control room. He tells Mobius and Sylvie that he knows what kind of god he needs to be, for them, and for everyone. He walks out through the door without a suit. The radiation burns off his TVA clothes, and under them is a green robe and a crown of horns. He breaks the Loom with his magic.
 The timelines start to die. He takes hold of them, fills them with green light, and pulls the whole bundle up a broken staircase to the empty chair at the end of time. He sits down and holds them. Seen from far away, the timelines look like a tree. It looks like **Yggdrasil**, the world tree from Norse myth.
+> T-MUZP_rtzE | Loki and the tree
 He wanted a throne all his life, and he was afraid to be alone. Now he has a throne, and he is alone, so that everyone else can live.
 
 ## After

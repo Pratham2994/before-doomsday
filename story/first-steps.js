@@ -6,6 +6,7 @@ Doctor Doom comes from this world. It is called **Earth-828**, and it is not the
 ## A different 1960s
 This Earth looks like the future as people in the 1960s imagined it: flying cars, round televisions and friendly robots. There are no Avengers, no Iron Man and no Captain America. There is one team, and the whole world loves them.
 The movie starts in a bathroom. **Sue Storm** is holding a pregnancy test. **Reed Richards**, her husband, is looking for something in the cupboard. They had tried for two years and had stopped hoping. He sees her face, and then he understands. Soon **Ben Grimm** and **Johnny Storm** guess it too, because at dinner Reed is acting strangely.
+> ViBOxVqgUhw | Sue tells Reed
 
 ## Who they are
 A television show celebrates their fourth year as heroes and tells their story. Four people flew into space in a rocket. Cosmic rays hit them, and each came back changed. Reed's body stretches. Sue turns invisible and makes force fields. Johnny burns and flies. Ben became a man of orange rock, and he cannot change back.
@@ -25,6 +26,8 @@ Reed checks the sky and finds that planets are missing. She visited five of them
 The four fly out in their ship to face Galactus. On the way they watch a whole planet get eaten. Then they are brought inside his ship. He is a giant in armor, as big as a skyscraper and almost as old as everything.
 Galactus offers them a deal. He can see that Sue's child has a power that nobody else has, called the **Power Cosmic**. That child could take his place and take over the endless hunger that he has suffered for so long. **If they give him the baby, he will leave Earth alone.** They say no.
 They run. The Silver Surfer chases them through space, and Sue starts to give birth. Reed flies the ship around a dead star that is so heavy it slows time, and they trap the Surfer there for a while. The baby is born in zero gravity, on the ship. It is a boy: **Franklin**.
+> rFvPvizUvZ8 | The Silver Surfer chases the ship
+> 5m4CHmA93XI | Franklin is born
 
 ## The world turns on them
 When they land, reporters ask if they beat Galactus. Reed cannot lie. He tells them about the offer, and he tells them they refused. The crowd goes silent. Then people get angry. Why should everyone die for one baby?
@@ -34,10 +37,12 @@ Sue walks out to the crowd with Franklin in her arms. She talks about her father
 ## Two plans
 Every country builds giant towers based on Reed's machine, to send the whole planet to another solar system. People turn off their lights to save energy. Then the Silver Surfer returns and destroys the towers one after another.
 Johnny has been learning her language from old signals. They are the last messages from the worlds she led Galactus to, and he plays them back to her. He has also learned who she was. Her name is **Shalla-Bal**, and she was an astronomer on a planet called Zenn-La. She offered herself to Galactus as a servant so that he would spare her home and her daughter. She leaves the last tower alone and flies away in pain.
+> nAtnCBE5XyE | Johnny learns who the Surfer was
 One tower is left, in New York. New plan: lure Galactus into it and send *him* to the far edge of the universe. The bait must be Franklin. The Mole Man opens his underground kingdom, and the whole city hides there.
 
 ## The battle for New York
 Galactus walks through New York and knocks over buildings. The baby seat in the middle of the machine is empty. It is a trick, but he sees through it, goes to their home and takes the real baby. He pulls Reed's stretched body like a rope until it almost breaks. Ben and Johnny slow him down.
+> fc6PQ7KpII0 | The four against Galactus
 Then Sue gets between Galactus and her son. She pushes the giant with everything she has, step by step, across the streets and into the machine. She drops to the ground.
 Galactus holds on to the edge. Somebody has to push him through and go with him. Johnny says goodbye and flies at him. The Silver Surfer gets there first. She throws Johnny aside, hits Galactus, and both disappear.
 

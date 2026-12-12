@@ -16,11 +16,13 @@ The girl is **America Chavez**. Over pizza she tells them three things. Dreams a
 
 ## Wanda
 The marks on the monster are witchcraft. So Strange goes to the expert. Wanda lives alone on a farm full of apple trees. He asks for help. She suggests that he bring America to her, where she will be safe. Then she says the girl's name. He never told her the name.
+> VepJbZ4UJyc | Strange visits Wanda in her garden
 The garden turns black and dead. It was an illusion. Wanda is the one who sent the monsters. She has read the whole Darkhold, and every night she dreams of her boys, who are alive in every other universe. She wants America's power so she can go and live with them. The girl would die. Strange says these children are not real. She says that he gave the Time Stone to Thanos and people called him a hero, but when she does what she wants, she is the enemy. She gives him until sunset.
 
 ## The attack on Kamar-Taj
 Kamar-Taj is the sorcerers' school in the mountains of Nepal. They build a shield over it. **The Scarlet Witch** floats down and whispers into the mind of one frightened student. He drops his part of the shield, and that is enough. She burns the place and kills many of them.
 Strange traps her in a world of mirrors. She crawls out through a reflection in a water bowl. She begins to pull America's power out. America panics, a star opens, and she and Strange fall through universe after universe: one made of paint, one of cartoons, one with dinosaurs.
+> Mn83jrfQZKg | The fall through many worlds
 
 ## Earth-838
 They land in a New York full of plants, where you cross the street on red and food is free. America tells him how her two mothers were pulled through a door that she opened by accident when she was small.
@@ -46,6 +48,7 @@ Strange escapes from Mordo. Christine takes him and America through a tunnel to 
 There is no sun. Pieces of a city float in a black sky. **This is what an incursion leaves behind.** One man still lives here, a Strange with a black eye in the middle of his forehead. He used his Darkhold too much. He says that he looked for a world where he was happy with Christine, and in each world where he found another Strange, he killed him.
 He will give up the book in exchange for Christine. They fight with musical notes pulled from a piano. Our Strange throws him out of the window onto a fence.
 Now Strange does what he should not do. He opens the Darkhold and dreamwalks. But there is no living Strange on Earth-616 that he can use, except the dead one on the roof. He takes over his own rotting corpse. The souls of the damned attack him for this, and Christine tells him to use them. He makes them into wings and flies to Wundagore as a zombie.
+> Bl47IKMr4AQ | Strange uses his dead body
 
 ## The ending on the mountain
 He cannot beat Wanda either. The old answer is to take America's power before Wanda does. The dead Strange from the start would have done it. This one tells America that each time she opened a door, it took her exactly where she needed to go. She should trust herself.

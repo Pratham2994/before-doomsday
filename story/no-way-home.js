@@ -5,6 +5,7 @@ This is the first MCU movie where people from other movie universes walk in. It 
 # The full story
 ## The secret is out
 The movie starts a second after the end of [[far-from-home]]. A news show has told the world two things: Spider-Man is a boy named **Peter Parker**, and he is a murderer. The second part is a lie. The villain Mysterio made the video before he died.
+> ww_Vz7-buOk | The first ten minutes of the movie
 A crowd closes in. Peter grabs his girlfriend **MJ** and swings away with her. Police question him, MJ, his best friend **Ned**, his **Aunt May**, and **Happy Hogan**. A blind lawyer gets the charges dropped. He also catches a brick that flies through the window behind his back. He is **Matt Murdock**, Daredevil (see [[daredevil]]).
 But half the city hates Peter. He, MJ and Ned apply to the same university, MIT. All three are rejected because they know Spider-Man.
 

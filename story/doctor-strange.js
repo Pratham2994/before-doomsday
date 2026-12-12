@@ -13,6 +13,7 @@ He hears of a man with a broken back who walks again. He learned it in Nepal, at
 
 ## Kamar-Taj
 Strange arrives with his last money. **Mordo**, a strict man who believes in rules, brings him in. Strange laughs at the talk about energy. The Ancient One pushes his **astral form**, his spirit, out of his body. Then she sends him through universes: hands that grow hands, colors, his own eye. She tells him that this world is only one of an infinite number. He lands on the floor and says: teach me. She throws him out on the street. He sits at the door for hours until Mordo asks her to change her mind.
+> v7J8XH4bwzs | The Ancient One opens his mind
 He learns slowly. His hands are not the problem, his pride is. She leaves him on Mount Everest so he has to open a door home by himself, and he does it just before he freezes. Then nothing can stop him. He reads all night and steals books from **Wong**, the serious librarian, with portals.
 In the library lies the **Eye of Agamotto**, a necklace that can control time. A forbidden book tells him how to use it. He makes an eaten apple whole again. Wong and Mordo shout at him. Breaking the laws of nature can make holes in reality or trap you in a moment forever. They tell him that the Avengers protect the world from physical dangers, and sorcerers protect it from mystical ones. Three houses, the **Sanctums** in New York, London and Hong Kong, make a shield around Earth.
 
@@ -25,6 +26,7 @@ In the hospital she and Strange stand outside of their bodies on a balcony in th
 ## I have come to bargain
 In Hong Kong the last house is already destroyed, and the sky is black. Wong is dead. Strange opens the Eye and turns time back. The buildings rebuild themselves around the fight. But Dormammu is not stopped by that, because he has no time.
 So Strange flies into the Dark Dimension, where a face as big as a planet is waiting. Dormammu, I've come to bargain. Dormammu kills him. Strange comes back: I've come to bargain. He has **made a loop of time**. Dormammu kills him again and again, with fire, spikes, fists. Strange says that he can lose for all eternity, and that makes Dormammu his prisoner. He will let him go only if he leaves Earth alone and takes his followers. Dormammu agrees. It is the only fight that Strange wins by losing.
+> DCrFkaZL254 | Strange comes to bargain
 Kaecilius gets what he wanted, eternal life in the dark, and he will not like it. Mordo looks at what they did. They broke the laws of nature. The bill comes due, he says. Always. He walks away.
 Strange wears his broken watch from Christine, his hands still shake, and he takes his place in the New York Sanctum. He learns that the stone in the necklace is an **Infinity Stone**.
 

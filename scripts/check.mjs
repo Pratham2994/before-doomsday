@@ -33,6 +33,7 @@ for (const { id, need } of [...TITLES, ...GUIDES]) {
   if (need) for (const s of sections) if (!text.includes(`# ${s}\n`)) problems.push(`${id}: no "${s}" section`);
   if (need && count < (need <= 2 ? 1200 : 500)) problems.push(`${id}: only ${count} words`);
   if (text.includes("—")) problems.push(`${id}: em dash`);
+  for (const [line] of text.matchAll(/^>.*$/gm)) if (!/^> [\w-]{11} \| \S/.test(line)) problems.push(`${id}: bad clip line "${line}"`);
   for (const [, link] of text.matchAll(/\[\[([\w-]+)/g)) if (!ids.has(link)) problems.push(`${id}: link to unknown title "${link}"`);
 }
 

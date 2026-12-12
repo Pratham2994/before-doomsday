@@ -27,6 +27,7 @@ He lies dead in the street, and Jane cries. Far away, the sleeping Odin sheds a 
 
 ## The bridge
 Now we learn that it was **Loki who let the first three Frost Giants in**, to spoil Thor's big day. He has made a deal with Laufey. He lets him into Asgard to kill Odin in his bed, and then kills Laufey himself, in front of his mother. He wants to be the hero. He turns the rainbow bridge on the ice world to destroy it and everyone in it. I never wanted the throne, he cries. I only ever wanted to be your equal.
+> _nMx9Ka2M_w | Loki visits the Frost Giants
 The brothers fight. The only way to save the ice people is to break the bridge. If Thor does, he can never see Jane again. He breaks it. Both hang over the edge. Odin is awake and holds them. Loki says that he could have done it, for all of them. Odin says softly: no, Loki. **Loki lets go** and falls into the dark.
 Thor tells his father that he has much to learn. On Earth Jane looks for a way to him. Heimdall sees her. She searches for you, he says.
 

@@ -11,6 +11,7 @@ Kate's mother wants to marry **Jack Duquesne**, a rich man who loves swords. Kat
 
 ## Episode 2: Hide and Seek
 Kate is thrilled. She is the world's greatest archer, she says. Clint is tired. He wants the suit, and then Christmas with his family. The **Tracksuit Mafia** burns down her flat, and the suit is gone. Clint has to join people who play knights in a park to get it back, and he lets an accountant beat him. He sends his children home and promises to be there for Christmas.
+> u7fsOxpeJvw | The Tracksuit Mafia
 He lets the gang catch him, to make them forget Kate. She falls through the roof to rescue him, and then both are tied up. In a dark room a deaf woman puts her hand on a speaker to feel the music. She is their boss, **Maya Lopez**.
 
 ## Episode 3: Echoes

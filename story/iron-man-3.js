@@ -16,11 +16,13 @@ In a garage he meets **Harley**, a boy of about ten with a potato gun and no fat
 
 ## The actor
 He has no suit. He buys things from a hardware store and breaks into the Mandarin's house in Miami with nail guns and Christmas balls. He finds two girls in a bed, a toilet that flushes, and the most dangerous man in the world, who talks like a drunk Englishman. His name is **Trevor Slattery**. **He is an actor.** They gave him drugs, a boat and a script. He did not know that the deaths were real.
+> uqyqwrWV5HM | Tony meets Trevor
 The man behind it is **Killian**. He stood on that roof all night and wanted to jump, and then he had an idea: be anonymous. He covers up his exploding soldiers with a false terrorist. He owns the war on both sides. Even the vice president works for him, because Extremis could give his daughter her leg back. He has taken Pepper and given her Extremis. Maya changes her mind, and he shoots her.
 The new **Iron Patriot**, Rhodes's suit in red, white and blue, is in Killian's hands. With it he takes the president out of his plane. Tony saves 13 people who are falling without parachutes, by letting them hold hands in the air. The suit is then hit by a truck. He was steering it from far away.
 
 ## Forty suits
 The president hangs over an oil ship in the Iron Patriot. Tony and Rhodes have two pistols. Then Tony says: J.A.R.V.I.S., it's Christmas. **Dozens of suits** come flying, big, small and strange ones. He jumps from one to the next while they break.
+> Fg-FXVnp5KY | All of the suits come
 Pepper falls 60 meters into fire in front of his eyes. Killian burns through every suit and tells him that he is the Mandarin. Tony lets a suit close around Killian and blows it up. Killian climbs out. Pepper stands there. Extremis has saved her too. She hits him, takes a suit's arm and kills him. She is scared of herself, and then says: that was really violent.
 Tony has all of the suits explode as fireworks, for her.
 

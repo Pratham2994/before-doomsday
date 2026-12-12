@@ -210,6 +210,23 @@ input[type="checkbox"] { width: 1.35rem; height: 1.35rem; margin: 0; accent-colo
 .story li { margin-bottom: 0.5em; }
 .story li::marker { color: var(--doom); }
 
+.clip { max-width: 32rem; margin: 1.5rem 0 1.75rem; }
+.clip button, .clip iframe { display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 4px; background: var(--panel); }
+.clip button { position: relative; overflow: hidden; cursor: pointer; }
+.clip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.clip button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: var(--doom) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 6v12l10-6z" fill="%23101512"/></svg>') center / 70% no-repeat;
+}
+.clip figcaption { margin-top: 0.5rem; color: var(--soft); font-size: 0.9375rem; }
+.clip figcaption a { white-space: nowrap; }
+
 .person-card { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
 .person-card h3 { margin: 0; }
 .person-card .role { margin: 0.2rem 0 0.8rem; color: var(--soft); }

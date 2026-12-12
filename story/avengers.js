@@ -34,6 +34,7 @@ Everyone shouts at everyone in the laboratory. Nobody notices that the sceptre i
 
 ## The ship falls
 Barton arrives with stolen soldiers and blows up an engine. The floor breaks, and Natasha and Bruce fall. He tries to hold on and fails. Hulk hunts her through the dark pipes. Thor fights him through the decks. A fighter plane shoots at him, and Hulk jumps onto it and falls to the ground far below.
+> zCzkhuW0SQ8 | Thor against Hulk
 Steve and Tony restart the engine together, though Steve understands nothing about it. Natasha fights Barton and hits his head hard. His eyes become normal.
 Loki tricks Thor into the cage with a copy of himself. **Coulson** comes with a huge gun he has never fired. Loki stabs him from behind and drops Thor out of the sky. Coulson tells Loki that he will lose because he does not believe in himself, and shoots him through a wall. When Fury gets there, Coulson says that it is all right. They never had anything to unite them. Then he dies.
 Fury throws Coulson's bloody cards on the table in front of Steve and Tony. He tells them about the idea: bring together special people who could become something more. Later we learn that the cards were never in Coulson's pocket. Fury dipped them in blood. The team needed a push.
@@ -43,6 +44,7 @@ Tony understands Loki's pride. He wants a big show and a tall building with a na
 Tony gets there first in a broken suit. He offers Loki a drink and tells him what he has done: he has made every one of these people angry. Loki says that he has an army. Tony says they have a Hulk. Loki touches Tony's chest with the sceptre, and it only clicks against the metal reactor. So he throws him out of the window. A new suit flies after Tony and closes around him just before he hits the street.
 The machine on the roof opens a hole in the sky. Thousands of aliens on flying chariots come out, and behind them swim metal monsters as big as ships.
 Steve, Natasha and Barton land. Thor joins them. Then Bruce arrives on a small, old motorcycle. Steve tells him that this would be a good time to get angry. Bruce says that is his secret: he is always angry. He turns around as he walks, becomes Hulk, and stops a monster with one punch. The camera circles around the six. **This is the first time they stand together.**
+> cILXVO90DeI | The six stand together
 Steve gives orders, and the police listen when they see how he fights. Barton shoots from a roof without looking. Thor calls lightning through a skyscraper. Loki screams at Hulk that he is a god. Hulk picks him up by the feet and smashes him into the floor five times.
 There are too many of them. The council orders a **nuclear bomb** on the city. Fury refuses, but a plane takes off anyway. Natasha jumps on an alien chariot and reaches the machine. Selvig is himself again and tells her that the sceptre can close the hole. She is ready. Tony asks her to wait. He catches the bomb and flies it up through the hole. He tries to call Pepper, and she does not see the call. He sees the huge enemy fleet in the dark, lets the bomb go, and his suit goes dead. The fleet burns. On the ground, every alien falls over. Natasha closes the hole, and Tony falls through at the last moment. Hulk catches him and roars until he wakes up.
 Tony suggests that they try shawarma, a kind of kebab. Loki crawls up and finds six people looking at him. He asks for that drink.
@@ -55,6 +57,7 @@ Thor takes Loki, in chains, and the cube home to Asgard. The six say goodbye in 
 The Other tells its master that humans cannot be ruled, and that to fight them is to court death. The master turns and smiles. It is **Thanos**.
 ## Post-credits
 The six heroes sit in a broken little restaurant and eat shawarma. Nobody speaks.
+> sPemKns0mA4 | The shawarma scene
 ## The other ending
 In [[endgame]], the future Avengers visit the minutes after this battle. The cube falls at Loki's feet, and he escapes. In *this* timeline he still goes home in chains, see [[dark-world]].
 

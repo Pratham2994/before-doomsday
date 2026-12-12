@@ -16,10 +16,13 @@ A silent fighter in a skull mask attacks Natasha for the bottles. This is **Task
 ## Sisters
 In Budapest Natasha finds Yelena. They greet each other by fighting with knives, plates and a curtain. Then they drink vodka. Natasha killed Dreykov here, she says. She and Clint blew up his building. His small daughter **Antonia** was inside. Natasha used the girl to be sure that he was there. Yelena tells her that he is alive. Nobody even looked for the Red Room, since the great Avenger had said that it was gone.
 Widows hunt them through the city. Yelena steals cars. She makes fun of the way Natasha lands, with one hand on the floor and her hair thrown back. She calls her a poser. Yelena also shows the thing she is most proud of: a vest with many pockets. It is the first thing that she ever bought for herself.
+> fJNNWY-eMWA | Taskmaster chases the sisters
 She talks about what they did to her in the Red Room. They took out all her organs so she could never have children. She says it like a joke.
+> KjytG5-Lx7w | Yelena's vest
 
 ## The family reunion
 To find the Red Room they need their father. Alexei sits in a Russian prison in the snow, fat and tattooed, arm wrestles everyone, and tells them stories about his fights with Captain America that cannot be true. They pull him out with a helicopter during an avalanche.
+> 4HhDy2r7yS0 | Alexei gets out of prison
 He is so proud of them. They have killed so many people! Yelena is hurt that he remembers nothing about her. They go to Melina, who lives on a farm with pigs. She trains a pig named Alexei and shows them that she can stop it from breathing with a tablet. She made the mind control.
 They sit at one table again. Natasha says it was not real. Yelena cries. To her it was. The best part of her life was fake, and none of them told her. Alexei, who is bad with words, sits on her bed and sings the song from the car when she was small, "American Pie." She joins in.
 But Melina had already called the Red Room.

@@ -18,6 +18,7 @@ In the 1980s the twins jump from babies to five years old. They find a dog, **Sp
 Outside, **Hayward**, the head of S.W.O.R.D., shows a film of Wanda stealing Vision's dead body. Monica sends in an old drone to talk to her, and Hayward orders it to shoot. Wanda comes out, red-eyed, throws the broken drone at his feet and tells him to leave her alone.
 Vision frees a colleague from the spell for a moment. The man begs him to make it stop. *She is in our heads, and it hurts.* Vision asks Wanda what she has done. Then the bell rings, and her dead brother **Pietro** stands there with another face. (He has the face of the actor from the X-Men movies.)
 At Halloween, now in the 1990s, Tommy finds out that he is as fast as his uncle. Vision walks to the edge of town. People stand there frozen, with tears on their faces. He pushes through the wall to get help for them and starts to fall apart. Billy feels it. Wanda makes the whole bubble bigger and swallows the camp, and Vision lives.
+> Axpmu8VJjfM | Halloween in Westview
 
 ## Episode 7: Agnes
 Now it looks like a comedy from the 2000s, with people talking to the camera. Wanda is tired. Things in the house change by themselves. Monica forces her way through the wall again. Her body has been changed three times by it, and now her eyes glow, and she can see energy.
@@ -29,6 +30,7 @@ Now she wants to know how Wanda can hold a whole town. She makes her walk throug
 - As a girl in Sokovia, she watched American comedies with her family. A bomb killed her parents. The second bomb lay in front of her and Pietro for two days and did not explode. Wanda had made a spell without knowing it.
 - Hydra let her touch the Mind Stone. She saw a figure with a crown.
 - After Pietro's death she sat in her room, and Vision came through the wall. She said that grief is like waves that drown her. He said that it cannot all be sorrow. What is grief, if not love that goes on?
+> ETlyrQTwioQ | What is grief?
 - After [[endgame]] she went to S.W.O.R.D. to bury Vision. Hayward showed her his body in pieces. She did **not** steal it. She drove to Westview. Vision had bought a small plot of land there, for them *to grow old in*. She broke down. The pain came out of her in a red wave and became a house, a town, and a Vision made out of her own memory and the piece of the Mind Stone in her.
 Agatha says that only one kind of person can do this. It is a myth: **the Scarlet Witch**.
 In a tent Hayward turns on the real body, which he has repaired. He uses the magic that Wanda left on the broken drone. The body is white.
@@ -38,6 +40,7 @@ The **white Vision** tries to kill Wanda, and her own Vision fights him. Agatha 
 Agatha wakes up the people of Westview. They surround Wanda and beg her. They feel her grief, they dream her nightmares, and some ask to die. She did not know. She opens the wall, and her children begin to dissolve. She closes it.
 The two Visions talk. If you replace every plank of a ship, is it the same ship? They agree that perhaps neither of them is the true one. Wanda's Vision unlocks the memories of the white one. It says, "I am Vision," and flies away. (This goes on in [[visionquest]].)
 Wanda lets Agatha drink all of her magic. But she has written runes on the wall of the town, a trick she had just learned. Inside them, only she can use magic. She becomes the **Scarlet Witch**, with a crown and red robe. She turns Agatha back into nosy Agnes and leaves her there.
+> SHMM4abUWfk | Wanda becomes the Scarlet Witch
 Hayward drives in and shoots at the boys. Monica steps in front of them, and the bullets pass through her. Darcy rams his car with a truck, and Jimmy Woo's people arrest him. Monica has also found out who "Pietro" is: a man from the town named **Ralph Bohner**, with Agatha's necklace around his neck.
 Then Wanda goes home. They put the boys to bed. Vision asks her what he is. You are my sadness and my hope, she says, but mostly you are my love. He says that they have said goodbye before, so it stands to reason that they will say hello again. The red wall comes closer, and he is gone. She stands on an empty piece of land. People look at her with hate. She flies away.
 
