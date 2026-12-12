@@ -12,12 +12,12 @@ In Tokyo **Yashida** is now the richest man in Japan, and he is dying. He does n
 
 ## The funeral
 Yashida has left everything to his granddaughter **Mariko**, and not to his son **Shingen**. At the funeral gangsters dressed as monks attack her. Logan fights, is shot, and **does not heal**. Mariko does not want his help. They escape on a fast train and fight with knives on the roof at 480 kilometers an hour. They hide in a small hotel and then in her family's old house near Nagasaki. He tells her about the hole. They fall in love. Yukio, who can see how people die, has seen him: on his back, with blood everywhere, holding his own heart in his hand.
-Mariko is taken. Logan finds out that her father and her fiance, a corrupt minister, are behind the attack. He throws the minister out of a window into a pool. How did you know there was a pool? I didn't.
+Mariko is taken by the gangsters, and then by **Harada**. He leads the family's ninjas and has loved her since they were children. Logan finds out that her father and her fiance, a corrupt minister, are behind the attack. He throws the minister out of a window into a pool. How did you know there was a pool? I didn't.
 In Yashida's laboratory he lies under a scanner. A small machine sits on his heart. He cuts himself open and **pulls it out with his own hand**. His heart stops. Yukio fights Shingen to win time. The heart beats, the wounds close, and Logan is whole again. He kills Shingen.
 
 ## The Silver Samurai
-In a snowy village men with bows shoot so many ropes into his back that he looks like a hedgehog. He wakes up tied to a machine. A giant robot made of adamantium stands in front of him with a burning sword, the **Silver Samurai**. Viper wants to take out his healing. Mariko frees him. The sword is so hot that it cuts off his metal claws. The robot drills into his bones and sucks out his life. The helmet opens. It is **Yashida**. He never died. He becomes younger while Logan ages. You told me that you didn't want it.
-Mariko throws the cut-off claws into his head. Logan grows new claws, of bone, and throws him off the cliff. He was already dead to me, he says. In his dream he tells Jean goodbye.
+In a snowy village men with bows shoot so many ropes into his back that he looks like a hedgehog. He wakes up tied to a machine. A giant robot made of adamantium stands in front of him with a burning sword, the **Silver Samurai**. Viper wants to take out his healing. Mariko frees him. Harada sees that he has served the wrong side, helps Logan, and the robot kills him. The sword is so hot that it cuts off his metal claws. The robot drills into his bones and sucks out his life. The helmet opens. It is **Yashida**. He never died. He becomes younger while Logan ages. You told me that you didn't want it.
+Mariko stabs him in the head with the cut-off claws. Logan grows new claws, of bone, and throws him off the cliff. He was already dead to me, he says. In his dream he tells Jean goodbye.
 Mariko leads the company. Yukio is his bodyguard now and flies with him. Where to? Up, he says. Let's just go up and then we'll see.
 
 # End credits

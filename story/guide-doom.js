@@ -17,7 +17,7 @@ In another Encore scene, he appears in **Bruce Banner's** bunker in a green glow
 ## 5. The witch
 In the last scene of [[visionquest]], he finds **Wanda Maximoff** under the ruins of her mountain, wakes her and tells her that her power will be his.
 ## 6. The sorcerer
-In the December version of [[brand-new-day]], **Doctor Strange** says that one man set off the incursions and is taking everyone who could stop them. Doom has **Banner** and **Captain Marvel** already. Then he attacks Strange and Wong.
+In the December version of [[brand-new-day]], **Doctor Strange** says that one man set off the incursions and is taking everyone who could stop them. He names **Banner** and **Captain Marvel**. You saw Doom take Banner, but no scene shows how he took her. Then a green portal opens, and Doom's magic hits Strange and Wong.
 
 # What we know for sure
 - He can travel between universes and through time, or he has something that can.

@@ -29,7 +29,7 @@ The machine that holds time breaks. **Loki takes all of the timelines in his han
 # Part 6: just before Doomsday
 **Two teams.** President Ross asks Sam to rebuild the Avengers, turns into a Red Hulk and goes to prison. A prisoner warns Sam that other worlds are coming. [[brave-new-world]] At the same time **Yelena, Bucky, Walker, Ghost, Red Guardian** and the very powerful and very broken **Bob** become the **New Avengers**. Sam's team and theirs argue about the name. Then a ship with a 4 on it arrives. [[thunderbolts]]
 **Vision** finds his sons again. [[visionquest]] **Spider-Man** meets a young **Jean Grey**, and the world learns that mutants exist. [[brand-new-day]]
-**And Doom.** **Victor von Doom** of Earth-828 has the face of Tony Stark. He has started the incursions. He takes the Hulk, Captain Marvel, and then he comes for Wanda and Strange. Three thousand universes are in danger. Loki leaves his place and knocks on Steve Rogers' door. [[endgame|Encore]]
+**And Doom.** **Victor von Doom** of Earth-828 has the face of Tony Stark. He has started the incursions. He takes the Hulk and, as Strange says, Captain Marvel. Then he comes for Wanda and Strange. Three thousand universes are in danger. Loki leaves his place and knocks on Steve Rogers' door. [[endgame|Encore]]
 **This is where Doomsday begins.**
 
 # Who stands where

@@ -12,13 +12,14 @@ Six years later he cuts wood in Canada and lives with the teacher **Kayla Silver
 
 ## The metal
 Stryker offers him a way to win. Logan lies in a tank, and they put liquid **adamantium** on his bones. His heart stops, and then it beats. He hears that Stryker wants to delete his memory. He breaks out and runs naked through the woods. An old couple takes him in, and they are kind to him. Agent Zero shoots them. Logan blows up his helicopter and walks away without looking.
-He finds out about an island where Stryker keeps mutants. Only one man has ever escaped from it: **Remy LeBeau, Gambit**, a card player in New Orleans. He thinks that Logan has come to bring him back and attacks with exploding cards. Then he flies him there.
+He looks for his old team. **Wraith** is still his friend. **Blob** is now enormous and boxes in Las Vegas, and he tells Logan the truth: Victor has worked for Stryker the whole time. Later Victor kills Wraith.
+There is an island where Stryker keeps mutants. Only one man has ever escaped from it: **Remy LeBeau, Gambit**, a card player in New Orleans. He thinks that Logan has come to bring him back and attacks with exploding cards. Then he flies him there.
 
 ## The island
 Kayla is alive. It was all a play. She is a mutant too, and can make people do what she wants by touch. Stryker has her sister. She really loved him in the end. Stryker had sent Victor to collect mutants and to make Logan angry enough to accept the metal. He builds the perfect killer out of all of their powers.
 The prisoners are children, and one has bandages over his eyes: the young **Scott Summers**. Stryker wakes up **Weapon XI, "the Deadpool."** It is Wade Wilson, with his mouth sewn shut, swords in his arms, Scott's beams and Wraith's teleporting. Logan and Victor fight back to back on a cooling tower, as in old days. Logan cuts off his head, and the beams cut the tower down. Gambit saves Logan from the stones.
 The children get away. Scott hears a voice in his head that leads them to a helicopter. A bald man who walks is waiting: **Charles Xavier**.
-Kayla has been shot. Stryker fires an adamantium bullet into Logan's head. He will live, but he will forget everything. Kayla touches Stryker and tells him to walk until his feet bleed, and then keep walking. Logan wakes up next to a dead woman and does not know her. Gambit asks if he is coming. He goes his own way.
+Kayla has been shot. Stryker fires two adamantium bullets into Logan's head. He will live, but he will forget everything. Kayla touches Stryker and tells him to walk until his feet bleed, and then keep walking. Logan wakes up next to a dead woman and does not know her. Gambit asks if he is coming. He goes his own way.
 
 # End credits
 Different cinemas showed different scenes:
@@ -47,6 +48,6 @@ ends: Dead.
 
 # Remember this
 - Stryker made Wolverine what he is.
-- An adamantium bullet erased his memory.
+- Adamantium bullets erased his memory.
 - After [[days-of-future-past]] this past went differently.
 `);

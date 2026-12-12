@@ -1,7 +1,7 @@
 // name, who, powers, limits, quirks, now
 const TEAMS = [
   ["The enemy", [
-    ["Victor von Doom (Doctor Doom)", "Robert Downey Jr. Ruler of Latveria on Earth-828", "Genius, magic, armor that he makes himself, and travel between universes.", "Nobody has shown one yet.", "Takes off his mask for a child. Speaks coldly. He does not kill the people he wants, he collects them.", "He started the incursions and has taken Bruce Banner and Captain Marvel. He found Wanda. Read [[guide-doom]]."],
+    ["Victor von Doom (Doctor Doom)", "Robert Downey Jr. Ruler of Latveria on Earth-828", "Genius, magic, armor that he makes himself, and travel between universes.", "Nobody has shown one yet.", "Takes off his mask for a child. Speaks coldly. He does not kill the people he wants, he collects them.", "He started the incursions and has taken Bruce Banner. Strange says that he has taken Captain Marvel too. He found Wanda. Read [[guide-doom]]."],
   ]],
   ["The first Avengers", [
     ["Steve Rogers", "Chris Evans. The first Captain America", "The best body a human can have: strong, fast, quick to heal. Worthy of Mjolnir.", "He can be hurt like a man, and he retired.", "Cannot walk past a bully. Keeps getting up.", "He lived in the 1940s with Peggy. Loki knocked on their door in [[endgame|Encore]]."],
@@ -50,7 +50,7 @@ const TEAMS = [
   ["Important, but not in the official cast list", [
     ["Wanda Maximoff (Scarlet Witch)", "Elizabeth Olsen", "Changes reality, enters minds.", "Grief.", "Soft voice.", "**Alive.** Doom found her under a mountain in [[visionquest]]."],
     ["Bruce Banner (Hulk)", "Mark Ruffalo", "Endless strength when angry.", "He does not control this angrier Hulk.", "Shy and polite as Bruce.", "**Taken by Doom** in [[endgame|Encore]]."],
-    ["Carol Danvers (Captain Marvel)", "Brie Larson", "Flies through space, takes in energy.", "Does everything alone.", "Dry humor.", "**Taken by Doom,** says Strange in [[brand-new-day]]."],
+    ["Carol Danvers (Captain Marvel)", "Brie Larson", "Flies through space, takes in energy.", "Does everything alone.", "Dry humor.", "**Taken by Doom,** says Strange in [[brand-new-day]]. No scene shows it."],
     ["Stephen Strange", "Benedict Cumberbatch", "Master of magic.", "The Darkhold gave him a third eye.", "Always wants to hold the knife.", "**Attacked by Doom** in [[brand-new-day]]."],
     ["Wong", "Benedict Wong. Sorcerer Supreme", "Great magic.", "Human.", "Serious, loves pop songs.", "**Attacked by Doom** together with Strange."],
     ["Franklin Richards", "Son of Reed and Sue", "The Power Cosmic. He brought his mother back from death.", "He is a small child.", "Trusts strangers.", "Doom was with him in [[first-steps]]."],

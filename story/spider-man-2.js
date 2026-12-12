@@ -18,7 +18,7 @@ Octavius needs a rare material from Harry, and the price is Spider-Man. Ask Pete
 
 ## The train
 They fight on a clock tower and on top of a train. Octavius breaks the brakes and jumps off. Peter stands at the front and shoots webs at the houses on both sides. He holds the train with his bare arms until his suit tears and he screams. It stops at the edge, and he falls. The people in the train carry him inside, above their heads. His mask is gone. **He's just a kid.** No older than my son. Two boys give it back: we won't tell nobody. Octavius comes for him, and all of them stand in the way.
-Harry takes the mask off his enemy to kill him, and sees his best friend. He drops the knife.
+Harry takes the mask off his enemy to kill him, and sees his best friend. He drops the knife. Peter asks only where Mary Jane is, and Harry tells him.
 At the river the new sun eats the pier. Peter shows Octavius his face. You once spoke to me about intelligence. You said it was a gift. Octavius fights with his own arms for the control. Listen to me now, he tells them. **I will not die a monster.** He pulls the whole machine down into the river, and himself with it.
 Mary Jane has seen Peter's face. She runs away from her own wedding in her white dress. I can't survive without you. Isn't it about time somebody saved your life? A siren sounds. Go get 'em, tiger.
 Harry hears his dead father in the mirror, breaks the glass, and finds a room full of masks and bombs.

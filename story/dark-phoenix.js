@@ -13,7 +13,7 @@ Charles once built walls in her mind. He had told her that her father died in th
 
 ## Who is right?
 At the funeral Hank tells Charles that it is his fault. Charles cannot say that he was wrong. Hank goes to **Magneto**, who lives on an island with other mutants that the government has given him. Jean was there to ask how he stopped wanting to hurt people. Now he hears that Raven is dead, and he wants Jean dead.
-A cold blonde woman, **Vuk**, finds Jean. She is a **D'Bari**, one of the last aliens of a world that this power destroyed. They can look like anyone. The force is a spark that gives life or takes it. She wants it to make Earth the new home for her kind. You're not a scared little girl, she tells Jean.
+A cold blonde woman, **Vuk**, finds Jean. Her people have already killed Jean's father. She is a **D'Bari**, one of the last aliens of a world that this power destroyed. They can look like anyone. The force is a spark that gives life or takes it. She wants it to make Earth the new home for her kind. You're not a scared little girl, she tells Jean.
 
 ## New York and the train
 The teams fight in the street in front of a house. Magneto gets in and puts a train from underground through the wall. Jean pushes the helmet on his head together until he bleeds. She makes Charles **walk up the stairs** like a puppet, with broken legs, to her. He finally says that he is sorry. She listens. Vuk begins to pull the power out of her, and it kills her. Scott and Charles break the link.

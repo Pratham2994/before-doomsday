@@ -1,6 +1,6 @@
 story(`
 # Why it matters
-This is the last MCU movie before Doomsday, and it happens just before it. The story itself is about Spider-Man alone in New York. But the end scene is one of the most important in all of Marvel right now. **Doctor Strange explains what Doctor Doom is doing, and then Doom walks in.** The movie also brings a young **Jean Grey** into the main universe, so mutants are no longer a secret.
+This is the last MCU movie before Doomsday, and it happens just before it. The story itself is about Spider-Man alone in New York. But the end scene is one of the most important in all of Marvel right now. **Doctor Strange explains what Doctor Doom is doing, and then Doom's magic comes for him.** The movie also brings a young **Jean Grey** into the main universe, so mutants are no longer a secret.
 
 # The full story
 ## Four years alone
@@ -53,20 +53,29 @@ MJ touches an old black necklace and smiles, and she does not know why. Peter ga
 ## Not alone any more
 Jean takes a bus out of the city. Metzger has disappeared, and Yelena is helping to investigate his office. At May's grave Peter promises that he will not carry everything alone. He lets DeWolff handle a robbery without him.
 He meets Ned in the street and introduces himself only as Peter. He holds out his hand and starts the handshake they invented as kids. Ned's hand does the rest by itself. Then Ned stops and stares at him.
-Later, Ned's app finds Spider-Man again. The dot is **in outer space**.
 
 # End credits
-## Scene 1: the secret is out (summer version)
-Metzger is driven over a bridge at night. He holds Peter's old device in his arms. On the radio, the secret files of Damage Control are on the news. They speak of a hidden project about **mutants living among humans**.
+There are two versions of this movie. The first came out in July 2026. The second, **[Brand New] Brand New Day**, came out on December 4, 2026, with about ten more minutes. Many people have not seen the second one, and it has the scenes that matter for Doomsday.
+## July version: Spider-Man in space
+Ned's app finds Spider-Man again. The dot is **in outer space**. The December version left this scene out.
+## December version, scene 1: the secret is out
+Metzger flees from New York in a car. He holds Peter's device. On the news, people talk about a secret project of Damage Control and about **mutants living among humans**.
 **What it means:** the main universe now knows that mutants exist, and Metzger has a machine that can switch them off.
-## Scene 2: Doctor Doom (December re-release)
-Many people have not seen this one. Sony put the movie back in cinemas in December 2026 with the title **(Brand New) Brand New Day** and added this scene.
-**Wong** walks through the magic house in New York and thinks somebody has broken in. It is **Doctor Strange**, back after a long time and in a panic. Wong asks what he has broken this time. Strange says that it was not him. Then he tells Wong what is going on:
+## December version, scene 2: Strange runs from Doom
+**Wong** hears a noise in the magic house in New York and thinks that somebody has broken in. It is **Doctor Strange**. He has hidden in the Mirror Dimension and now breaks out of a mirror, in a panic. Wong asks what he has done this time. Strange says that it was not him. Then he tells Wong what is going on:
 - The multiverse is falling apart. Somebody started the **incursions on purpose**.
-- The same person is **kidnapping everyone who might be able to stop it**. He already has **Bruce Banner** and **Captain Marvel**.
-- Strange has been running from him.
-He begs Wong to warn every sorcerer. Before Wong can do anything, the man is there. **Doctor Doom attacks them both.**
-**What it means:** this is the clearest picture we have before the movie. Doom is the cause, and not only a threat among others. You see him take Banner in the Encore scenes of [[endgame]].
+- The same person is **kidnapping everyone who might be able to stop it**. Strange names two people, Banner and Danvers, and then himself.
+- He has never seen power like this, and the house is not safe from it.
+He tells Wong to call every sorcerer. Then a green portal opens, and magic shoots out of it at both of them. The scene stops there. You do not see what happens to them.
+**What it means:** nobody says the name Doom, but the green magic is his. He is the cause, and not only a threat among others.
+## Did we see him take Hulk and Captain Marvel?
+- **Hulk: yes.** You see it in [[endgame|Endgame: Encore]], in the second new scene.
+- **Captain Marvel: no.** There is no scene of it anywhere. We know it only because Strange says her name here. She was last seen free in [[the-marvels]].
+- **Wanda:** you see Doom find her at the end of [[visionquest]].
+## Other new scenes in the December version
+- At the hospital the nurse **Claire Temple** (from [[daredevil]]) looks at Peter and tells him to ask a scientist about his body. That is why he goes to Banner. She pretends that he is there to give flu shots, so he has to visit a class of children.
+- Hulk holds Peter's head under water in their fight.
+- MJ falls asleep while she works on the device, and Peter lays a blanket over her.
 
 # Characters
 @ Peter Parker (Spider-Man) | played by Tom Holland
@@ -96,14 +105,14 @@ ends: Free, with the device.
 @ Michelle "MJ" Jones-Watson and Ned Leeds | played by Zendaya and Jacob Batalon
 ends: Safe. Ned looks as if he remembers something.
 @ Doctor Strange and Wong | played by Benedict Cumberbatch and Benedict Wong
-ends: Under attack by Doom.
+ends: Attacked through Doom's portal. Nobody knows if he caught them.
 @ Doctor Doom | see [[guide-doom]]
 ends: He starts incursions and collects heroes.
 
 # Remember this
 - **Doom started the incursions.** He takes people who could stop him.
-- He has Bruce Banner and Captain Marvel.
+- He has Bruce Banner. Strange says that he has Captain Marvel too, but no scene shows it.
 - Strange was hiding from him and has now been found.
 - Mutants on Earth-616 are public news.
-- Spider-Man was last seen in space.
+- In the July version Spider-Man was last seen in space.
 `);

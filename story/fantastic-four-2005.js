@@ -17,7 +17,7 @@ Victor's company crashes because of the accident. The scar on his face grows, an
 Reed builds a machine and tests it on himself first, and it does not have enough power. Victor puts Ben into it and gives it the power. Ben is human again. Now nobody is strong enough. Victor takes all of the energy and becomes **Doctor Doom**, with a metal mask that had been a present from his country. He freezes Reed until his body is hard like rubber in winter.
 He fires a rocket at the building that follows heat. Johnny jumps from the roof, shouts his name, flies for the first time and leads it out to sea. Sue fights Victor alone. Ben looks at his human hands and goes back into the machine. He chooses to be the Thing again.
 In the street Johnny makes a fire as hot as a star around Victor, Sue holds it in with her field until her nose bleeds, and Reed sprays cold water on him. Hot metal, cooled quickly. Victor stands there like a statue.
-On a boat they celebrate. Reed asks Sue to marry him, with a ring that he stretches through. Johnny burns a 4 into the sky.
+On a boat they celebrate. Reed asks Sue to marry him, and she says yes. Johnny burns a 4 into the sky.
 
 # End credits
 There is no extra scene. At the end Victor's frozen body travels home to Latveria on a ship. The ship's electronics flicker.

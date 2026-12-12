@@ -100,5 +100,5 @@ ends: **Alive, found by Doom.**
 - Wanda is alive under Mount Wundagore, and **Doom found her**.
 - Vision, Billy and Tommy are alive and together. Nobody has told Wanda.
 - Ultron is free and has a body.
-- Doom is collecting power: Hulk, Captain Marvel, Wanda.
+- Doom is collecting power: Hulk, Wanda, and Captain Marvel as well, if Strange is right in [[brand-new-day]].
 `);

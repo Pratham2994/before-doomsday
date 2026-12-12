@@ -1,6 +1,6 @@
 story(`
 # Why it matters
-The mid-credits scene is the first time the MCU steps into a world with the X-Men. **Beast** is there, played by the same actor as in the old movies, and he is in Doomsday. The movie also leaves **Captain Marvel** where Doom can find her. [[brand-new-day]] says that he has taken her.
+The mid-credits scene is the first time the MCU steps into a world with the X-Men. **Beast** is there, played by the same actor as in the old movies, and he is in Doomsday. The movie also leaves **Captain Marvel** where Doom can find her. In [[brand-new-day]] Strange says that he has taken her, but no scene shows it.
 
 # The full story
 ## Before you start
@@ -66,5 +66,5 @@ ends: Kamala asks her to join. In Doomsday.
 - Monica is lost in a universe with X-Men.
 - Beast works there with someone named Charles.
 - Kamala is trying to start a team with Kate and Cassie.
-- Captain Marvel is one of the people Doom has caught.
+- Strange says that Doom has caught Captain Marvel. You never see it happen.
 `);
