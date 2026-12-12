@@ -11,7 +11,7 @@ Last updated: 2026-12-13.
 - Every title was compared with a source (the Marvel Cinematic Universe wiki or Wikipedia), except for the gaps listed below.
 - 87 official clips sit under the matching scene in 39 titles.
 - The topic `marvel's official list` marks the 17 titles that Marvel itself recommends before Doomsday.
-- 28 YouTube recaps are listed. 19 were read through their full transcript, and their notes were corrected. The others were only scanned: q71gLweEX1U, E1HY8Zq6Xuw, m_r5agbM_rY and CYsuZTElCTg (2 to 6 hours each), and the Hindi ones except ComicVerse Part 2.
+- 28 YouTube recaps are listed. 21 were read through their full transcript, and their notes were corrected. The other 7 were only scanned for key words: q71gLweEX1U (6 hours), CYsuZTElCTg (3.5 hours), and the five Hindi ones TiX9R1wDOW4, 0q4PGpVoWYg, S8giyLYzA1o, 95GgMkfrtSk and CevjOY5bmdM.
 - The index on the left follows the scroll, and Back and Forward keep filters and place.
 
 ## Next
