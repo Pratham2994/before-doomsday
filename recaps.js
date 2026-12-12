@@ -39,7 +39,7 @@ const GROUPS = [
   ["In Hindi", "These are among the best recaps anywhere, if you understand Hindi.", [
     ["TiX9R1wDOW4", "Only Video You Need Before Avengers Doomsday", "DesiNerd", "58:09", "Everything after Endgame, up to Brand New Day.", "The X-Men need their own video."],
     ["0q4PGpVoWYg", "Entire Multiverse Saga Explained, Part 1", "ComicVerse", "48:21", "WandaVision to Wakanda Forever, with many explanations.", "Continue with part 2."],
-    ["YZUwID1kzDo", "Entire Multiverse Saga Explained, Part 2", "ComicVerse", "40:53", "The second half of the same story.", "I did not check the transcript of part 2, only of part 1."],
+    ["YZUwID1kzDo", "Entire Multiverse Saga Explained, Part 2", "ComicVerse", "40:53", "Ant-Man 3 to The Fantastic Four, title by title: Loki season 2, The Marvels, Deadpool & Wolverine, Agatha, Thunderbolts and more. It explains anchor beings and incursions well.", "It stops before Wonder Man, Brand New Day, VisionQuest and Encore. One slip: it says that Daredevil sank the ship, but the captain did."],
     ["S8giyLYzA1o", "Complete X-Men Timeline Explained In 60 Minutes", "Filxman", "1:00:59", "All of the X-Men movies in the order they happen.", "Nothing important."],
     ["95GgMkfrtSk", "Who is Dr. Doom?", "ComicVerse", "23:45", "Doom's life in the **comics**: his mother, Mephisto and Latveria.", "The movie can be different."],
     ["CevjOY5bmdM", "Doctor Doom Collects Doctor Strange", "PJ Explained", "18:06", "The new end scene of Brand New Day, line by line.", "It has some theories. They are guesses."],

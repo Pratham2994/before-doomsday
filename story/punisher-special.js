@@ -21,7 +21,7 @@ The fire engines come, and he walks away. He lays the flower on Lisa's grave. He
 Later Mickey and his friends attack a couple. A man with a white skull on his chest is there. Johnny stands at the side of the street and says that this one took someone from him. Mickey runs. He does not get far.
 
 # End credits
-I have no source that names an extra scene.
+The Marvel wiki lists no extra scene.
 
 # Characters
 @ Frank Castle (The Punisher) | played by Jon Bernthal

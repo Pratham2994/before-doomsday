@@ -9,7 +9,7 @@ A very elegant old woman is told that she has only weeks to live. **Alexandra** 
 
 ## The corridor
 Luke and Danny meet in an alley. Danny hits him with the glowing fist, and Luke slides across the street and gets up. Matt is sent to be the lawyer of Jessica. All four come, for different reasons, to the same company, **Midland Circle**. They find each other in a corridor full of fighters. Elektra hits Luke. Matt fights with a scarf tied around his head, and hears that he knows her.
-They hide in a small Chinese restaurant, the Royal Dragon, and argue over soup. I'm not looking for superfriends, says Jessica. **Stick**, the blind teacher, explains it. The Hand has five leaders, the Fingers: Alexandra, **Madame Gao**, **Bakuto**, the bear hunter **Sowande** and **Murakami**. They were once monks of K'un-Lun, and wanted to live forever. Under the city lies a wall. The Iron Fist is the key to it.
+They hide in a small Chinese restaurant, the Royal Dragon, and argue over soup. I'm not looking for superfriends, says Jessica. **Stick**, the blind teacher, explains it. The Hand has five leaders, the Fingers: Alexandra, **Madame Gao**, **Bakuto**, **Sowande** and the silent hunter **Murakami**. They were once monks of K'un-Lun, and wanted to live forever. Under the city lies a wall. The Iron Fist is the key to it.
 
 ## The betrayal
 Stick cuts off Sowande's head after they had caught him. He sees that the Hand needs Danny and wants to **kill him** so that they cannot use him. Elektra arrives. She kills Stick in front of Matt and takes Danny. She comes back to herself bit by bit. She had a tomb, and now she has a throne. When Alexandra talks about her great plan again, **Elektra stabs her** in the middle of the sentence. The Hand has a new leader.

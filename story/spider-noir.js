@@ -22,7 +22,7 @@ Silvermane catches Ben and wants the Spider to come. Robbie puts on the mask and
 Robbie gets his own newspaper in Harlem. On the glass door there is a new sign: Reilly and Ruiz, Investigations.
 
 # End credits
-I have no source that names an extra scene.
+Wikipedia lists no extra scene.
 
 # Characters
 @ Ben Reilly (the Spider) | played by Nicolas Cage
