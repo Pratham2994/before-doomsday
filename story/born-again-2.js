@@ -21,7 +21,7 @@ Matt calls the mayor to the witness stand. He shows the film of the dead sailor.
 Fisk goes. The Task Force is arrested. Luke Cage comes home to Jessica and his daughter. Dex works for Mr. Charles. Heather puts on Muse's mask. Matt and Karen have a quiet morning. Then the police knock. He has confessed to everything that Daredevil ever did. He goes to prison and smiles a little.
 
 # End credits
-I have no reliable source for extra scenes in this season, so I leave this open.
+The Marvel wiki lists no extra scenes for this season.
 
 # Characters
 @ Matt Murdock (Daredevil) | played by Charlie Cox

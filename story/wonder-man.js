@@ -20,7 +20,7 @@ He waits for the police. Nobody comes. Trevor has put on his old beard and rings
 Then he asks a prison guard if he may follow him around for a role. He walks into the prison, takes Trevor by the arm, breaks through the wall, and they fly away.
 
 # End credits
-I have no reliable source for extra scenes in this series, so I leave this open.
+The Marvel wiki lists no extra scenes for this series.
 
 # Characters
 @ Simon Williams (Wonder Man) | played by Yahya Abdul-Mateen II
