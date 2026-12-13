@@ -29,6 +29,7 @@ Each file is one call: ``story(`...`)``. No backticks or `${` inside the text.
 
 - Write every plot in our own words. Never paste wiki text.
 - No Doomsday leaks or plot spoilers. Cast names come only from the official cast.
+- The line under a title on the main page (`line` in `titles.js`) never spoils that title or an older one: no deaths, twists, endings or surprise guests. Story pages may tell everything.
 - Say **Comics** in bold when a fact comes from the comics and not from a movie or series.
 - Simple words, short sentences. The reader may not know who anyone is.
 

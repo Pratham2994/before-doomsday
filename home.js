@@ -8,7 +8,7 @@ fill("need", NEEDS.slice(1).map((n, i) => [i + 1, n.label]));
 fill("universe", UNIVERSES.map(u => [u.name, u.name]));
 fill("topic", [...new Set(TITLES.flatMap(t => t.topics))].sort((a, b) => a.localeCompare(b)).map(t => [t, t]));
 
-const haystack = new Map(TITLES.map(t => [t.id, plain([t.name, t.year, t.why, t.universe, ...t.topics, ...t.inDoomsday, NAMES[t.id]].join(" "))]));
+const haystack = new Map(TITLES.map(t => [t.id, plain([t.name, t.year, t.why, t.line, t.universe, ...t.topics, ...t.inDoomsday, NAMES[t.id]].join(" "))]));
 
 // The history entry keeps the filters, so Back and Forward bring them back with the scroll place.
 const more = form.querySelector("details");
@@ -40,7 +40,7 @@ const row = t => `
   <li class="row${done.has(t.id) ? " is-done" : ""}" data-need="${t.need}">
     <div>
       <h3><a href="read.html?id=${t.id}">${escapeHtml(t.name)}</a> <span class="year">${t.year}</span></h3>
-      <p>${escapeHtml(t.why)}</p>
+      <p>${escapeHtml(t.line)}</p>
       <div class="tags">
         ${t.inDoomsday.map(p => `<span class="person">${escapeHtml(p)}</span>`).join("")}
         <span>${t.universe}</span><span>${t.kind}</span>
