@@ -48,7 +48,10 @@ function story(text) {
   if (title) main.querySelector("[data-done]").addEventListener("change", e => setDone(id, e.target.checked));
   main.addEventListener("click", e => {
     const button = e.target.closest("[data-video]");
-    if (button) button.replaceWith(player(button));
+    if (!button) return;
+    // YouTube shows error 153 inside a page opened from a file, so go to YouTube itself.
+    if (location.protocol === "file:") button.closest("figure").querySelector("a").click();
+    else button.replaceWith(player(button));
   });
   const isBack = performance.getEntriesByType("navigation")[0].type !== "navigate";
   if (location.hash && !isBack) document.getElementById(location.hash.slice(1))?.scrollIntoView();

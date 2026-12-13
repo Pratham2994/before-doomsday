@@ -4,7 +4,7 @@ A plain HTML, CSS and JS site that tells every Marvel story in full, sorted by h
 
 ## Commands
 
-- Run: open `index.html` in a browser. There is nothing to install or build. Clips play only on the live site, because YouTube refuses pages opened from a file.
+- Run: open `index.html` in a browser. There is nothing to install or build. Clips play inside the page only on the live site. YouTube refuses pages opened from a file (error 153), so there a clip opens on YouTube.
 - Publish: `git push`. GitHub Pages serves the `main` branch at https://pratham2994.github.io/before-doomsday/.
 - Check stories: `node scripts/check.mjs` (missing files, missing sections, broken links between titles). It also rebuilds `names.js`, so run it after every story change.
 
